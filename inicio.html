@@ -1,0 +1,133 @@
+﻿<!DOCTYPE html>
+
+<html lang="es">
+
+<head>
+
+	<meta charset="UTF-8">
+
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+	<title>Inicio de sesión - WARNMEX</title>
+
+	<link rel="stylesheet" href="styleIni.css?v=20260330n">
+
+	<script src="https://www.google.com/recaptcha/api.js" async defer></script>
+
+
+	<link rel='stylesheet' href='profileMenu.css?v=20260330n'>
+</head>
+
+<body>
+
+	<header class="header">
+
+		<a href="#" class="logo"><img src="Logo.jpeg" alt="Logo WARNMEX"></a>
+
+		<nav class="nav">
+
+			<button class="menu-toggle" aria-label="Abrir menú">&#9776;</button>
+
+			<div class="nav-links">
+			
+				<a href="usuarios.html">Usuarios</a>
+
+				<a href="index.html">Volver a Página inicial</a>
+
+				
+
+			</div>
+
+		</nav>
+
+	</header>
+
+	<hr class="section-divider">
+
+  <div class="bienvenida"><b><i>¡Bienvenido de nuevo!</i></b></div>
+
+  <main>
+
+		<div class="main">
+
+				<div class="titulo">Inicia sesión con tu cuenta</div>
+
+								<form id="loginForm">
+
+			<div id="mensaje" style="display:none; padding:0.6rem; margin:0.6rem 0; border-radius:4px; text-align:center;"></div>
+
+			<div class="form-group">
+
+				<img src="sobre.png" alt="Correo">
+
+				<input type="email" id="email" name="email" placeholder="Correo electrónico" required>
+
+			</div>
+
+			<div class="form-group">
+
+				<img src="candado.png" alt="Contraseña">
+
+				<input type="password" id="contrasena" name="contrasena" placeholder="Contraseña" required>
+
+			</div>
+
+			<div class="g-recaptcha" data-sitekey="6LeIxAcTAAAAAJcZVRqyHh71UMIEGNQ_MXjiZKhI" style="margin: 0.7rem 0;"></div>
+
+							<input type="hidden" name="csrf_token" id="csrf_token">
+							<button type="submit" class="btn">Iniciar sesión</button>
+
+		</form>
+
+		<!-- Tu comentario aquí <div style="margin-top:0.8rem; text-align:center;">
+
+      Regresar a... 
+
+			<a class="enlace" href="index.html">Página de inicio</a>
+
+		</div>-->
+
+		<div style="margin-top:0.6rem; text-align:center;">
+
+			¿No tienes una cuenta?
+
+			<a class="enlace" href="usuarios.html">Regístrate aquí</a>
+
+		</div>
+
+		<div class="recuperar">
+
+			<div class="titulo-recuperar">¿Olvidaste tu contraseña?</div>
+
+			<form id="recuperarForm" style="display:none;" onsubmit="event.preventDefault(); recuperarContrasena();">
+
+				<div class="form-group">
+
+					<img src="sobre.png" alt="Correo">
+
+					<input type="email" placeholder="Correo electrónico para recuperar" required>
+
+				</div>
+
+				<button type="submit" class="btn">Recuperar contraseña</button>
+
+				<button type="button" class="btn" onclick="cancelarRecuperar()" style="background:#ccc;color:#333;">Cancelar</button>
+
+			</form>
+
+			<span class="enlace" onclick="mostrarRecuperar()">Recuperar contraseña</span>
+
+		</div>
+
+	</main>
+
+	<script src="scriptIni.js?v=20260330n"></script>
+
+
+	<script src='profileMenu.js?v=20260330n'></script>
+</body>
+
+</html>
+
+
+

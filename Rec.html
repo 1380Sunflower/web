@@ -1,0 +1,86 @@
+﻿<!DOCTYPE html>
+<html lang="es">
+<head>
+        <link rel="stylesheet" href="logout-btn.css?v=20260330" />
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Recordatorios - WARNMEX</title>
+    <link rel="stylesheet" href="styleRec.css?v=20260330n">
+    <link rel="stylesheet" href="styleA.css?v=20260330n"> 
+    <script src="authGuard.js?v=20260330n" defer></script>
+    <link rel="stylesheet" href="profileMenu.css?v=20260330n">
+</head>
+<body>
+    <header class="header">
+        <a href="index.html" class="logo"><img src="Logo.png" alt="Logo WARNMEX"></a>
+        <nav class="nav">
+            <button class="menu-toggle" aria-label="Abrir menú">&#9776;</button>
+            <div class="nav-links">
+                <a href="index.html">Volver a Página inicial</a>
+                <a href="indexA.html">Inicio</a>
+                <a href="inv.html">Inventario</a>
+                <a href="Rep.html">Reportes</a>
+                <a href="SACA.html">SAC</a>
+            </div>
+        </nav>
+    </header>
+
+    <main class="content">
+        <section class="dashboard">
+                       
+            <h1>Recordatorios y Alertas</h1>
+            <p>Gestiona notificaciones de vencimientos y mantenimientos.</p>
+
+            <!-- Listado de alertas -->
+            <div class="alertas-list">
+                <h2>Alertas Activas</h2>
+                <ul id="alertasList"></ul>
+            </div>
+             <!-- Ventana emergente para alertas activas -->
+                        <div id="popup" class="popup" style="display:none;">
+                            <div class="popup-content"></div>
+                        </div>
+              <!-- Panel de alertas de mantenimiento -->
+            <div class="mantenimiento-panel">
+                <h2>Alertas de Mantenimiento de Extintores</h2>
+                <div id="mantenimientoAlertas"></div>
+            </div>
+
+
+            <!-- Listado de elementos próximos a vencimiento -->
+            <div class="elementos-list">
+                <h2>Elementos Próximos a Vencimiento</h2>
+                <div class="filters">
+                    <label for="filtroTipo">Filtrar:</label>
+                    <select id="filtroTipo">
+                        <option value="todos">Todos</option>
+                        <option value="visto_bueno">Visto Bueno</option>
+                        <option value="mantenimiento">Mantenimiento</option>
+                    </select>
+                    <button id="filtrarBtn">Filtrar</button>
+                    <button id="limpiarBtn">Limpiar</button>
+                    <button id="exportarPDFBtn">PDF</button>
+                    <button id="exportarExcelBtn">Excel</button>
+                </div>
+                <table id="elementosTable">
+                    <thead>
+                        <tr>
+                            <th>ID</th>
+                            <th>Tipo</th>
+                            <th>Descripción</th>
+                            <th>Fecha Vto.</th>
+                            <th>Estado</th>
+                            <th>Acciones</th>
+                        </tr>
+                    </thead>
+                    <tbody id="elementosBody"></tbody>
+                </table>
+                <div id="elementosPagination"></div>
+            </div>
+        </section>
+    </main>
+
+    <script src="scriptRec.js?v=20260330n"></script>
+    <script src="profileMenu.js?v=20260330n"></script>
+</body>
+</html>

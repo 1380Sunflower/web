@@ -1,0 +1,227 @@
+﻿<!DOCTYPE html>
+
+<html lang="es">
+
+<head>
+    <link rel="stylesheet" href="logout-btn.css?v=20260402f" />
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Capacitaciones - WARNMEX</title>
+
+    <link rel="stylesheet" href="styleCap.css?v=20260402n">
+
+    <script src="authGuard.js?v=20260402n" defer></script>
+
+
+    <link rel='stylesheet' href='profileMenu.css?v=20260402n'>
+</head>
+
+<body>
+
+    <header class="header">
+
+        <a href="#" class="logo"><img src="Logo.png" alt="Logo WARNMEX"></a>
+
+        <nav class="nav">
+
+            <button class="menu-toggle" aria-label="Abrir menú">&#9776;</button>
+
+            <div class="nav-links">
+                <a href="index.html">Volver a Página inicial</a>
+                <a href="indexES.html">Inicio</a>
+                <a href="CatProd.html">Catálogo</a>
+                <a href="serv.html">Servicios</a>
+                <a href="SAC.html">SAC</a>
+
+            </div>
+
+        </nav>
+
+    </header>
+
+
+
+    <main class="serv-main">
+
+        <section class="serv-top-layout">
+
+            <section class="servicios-list">
+
+                <div class="serv-card">
+
+                    <div class="card-media"><img src="PriAux.png" alt="Primeros Auxilios"></div>
+
+                    <div class="card-body">
+
+                        <h3>Primeros Auxilios</h3>
+
+                        <p>Cuidados inmediatos que se brindan a una persona antes de recibir atención médica profesional.</p>
+
+                    </div>
+
+                </div>
+
+                <div class="serv-card">
+
+                    <div class="card-media"><img src="incendio.jpeg" alt="Uso de Extintores"></div>
+
+                    <div class="card-body">
+
+                        <h3>Uso y Manejo de Extintores</h3>
+
+                        <p>Para conocer los tipos de fuego y aplicar correctamente el extintor adecuado para apagar incendios de manera segura.</p>
+
+                    </div>
+
+                </div>
+
+                <div class="serv-card">
+
+                    <div class="card-media"><img src="confAr.png" alt="Evacuación"></div>
+
+                    <div class="card-body">
+
+                        <h3>Evacuación</h3>
+
+                        <p>Proceso ordenado de trasladar a las personas a un lugar seguro ante una emergencia para proteger su vida.</p>
+
+                    </div>
+
+                </div>
+
+                <div class="serv-card">
+
+                    <div class="card-media"><img src="busqueda.jpg" alt="Búsqueda y Rescate"></div>
+
+                    <div class="card-body">
+
+                        <h3>Búsqueda y Rescate</h3>
+
+                        <p>Consiste en localizar, auxiliar y poner a salvo a personas afectadas durante una emergencia o desastre.</p>
+
+                    </div>
+
+                </div>
+
+                <div class="serv-card">
+
+                    <div class="card-media"><img src="conflicto.jpg" alt="Conflicto Armado"></div>
+
+                    <div class="card-body">
+
+                        <h3>Conflicto Armado</h3>
+
+                        <p>Estrategia preventiva en un enfrentamiento violento para proteger a la población.</p>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+            <section class="serv-right-panel">
+
+                <h1 class="titulo">Solicitar capacitaciones</h1>
+
+                <div class="intro-container">
+
+                    <p class="intro-text">En WARNMEX, ofrecemos una amplia gama de capacitaciones especializadas diseñadas para equiparte con los conocimientos y habilidades necesarias para enfrentar situaciones de emergencia de manera efectiva y segura. A continuación, encontrará una lista de las capacitaciones que ofrecemos junto con un formulario para solicitar la capacitación que mejor se adapte a sus necesidades.</p>
+
+                    <div class="grupo"><img src="Curso.jpeg" alt="Cursos de Capacitación"></div>
+
+                </div>
+
+                <section class="form-seccion">
+
+                    <div class="form-wrapper form-wrapper-compact">
+
+                        <h2>Formulario de solicitud de capacitación</h2>
+
+                        <form id="servForm">
+
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <input type="text" id="empresa" name="empresa" required placeholder="Empresa *">
+                                </div>
+                                <div class="form-group">
+                                    <input type="text" id="nombre" name="nombre" required placeholder="Nombre *">
+                                </div>
+                            </div>
+
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <input type="text" id="apellidoP" name="apellidoP" required placeholder="Apellido paterno *">
+                                </div>
+                                <div class="form-group">
+                                    <input type="text" id="apellidoM" name="apellidoM" required placeholder="Apellido materno *">
+                                </div>
+                            </div>
+
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <input type="email" id="email" name="email" required placeholder="Correo electrónico *">
+                                </div>
+                                <div class="form-group">
+                                    <input type="tel" id="telefono" name="telefono" required placeholder="Teléfono *">
+                                </div>
+                            </div>
+
+                             <div class="form-group form-group-full">
+                                <select id="titulo" name="titulo" required title="Seleccione una capacitacion" aria-label="Seleccione una capacitacion">
+                                    <option value="">-- Seleccione una capacitación --</option>
+                                </select>
+                            </div>
+
+                            <div class="form-group form-group-full">
+                                <input type="date" id="fecha" name="fecha" placeholder="Fecha preferida *">
+                            </div>
+
+                            <div class="form-actions">
+                                <button type="submit" class="btn solicitar">Enviar solicitud</button>
+                                <button type="button" class="btn cancelar" id="btnCancelar">Cancelar</button>
+                            </div>
+
+                            <div id="formMensaje" role="status" aria-live="polite"></div>
+
+                        </form>
+
+                    </div>
+
+                    <!-- Modal para solicitar otra capacitación -->
+                    <div id="modalOtraCap" class="modal-otro-servicio" style="display:none;">
+                        <div class="modal-content">
+                            <p>¿Deseas solicitar otra capacitación?</p>
+                            <div class="modal-actions">
+                                <button id="btnOtraSi" class="btn">Sí</button>
+                                <button id="btnOtraNo" class="btn">No</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Acciones finales: cotización/pago -->
+                    <div id="accionesFinalesCap" class="acciones-finales" style="display:none;">
+                        <button id="btnSolicitarCotizacionCap" class="btn">Solicitar cotización</button>
+                        <button id="btnIrPagoCap" class="btn">Ir a pago</button>
+                    </div>
+
+                </section>
+
+            </section>
+
+        </section>
+
+    </main>
+
+
+
+    <script src="scriptCap.js?v=20260402n"></script>
+
+
+    <script src='profileMenu.js?v=20260402n'></script>
+</body>
+
+</html>
+

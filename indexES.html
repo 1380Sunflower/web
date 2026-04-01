@@ -1,0 +1,134 @@
+﻿<!DOCTYPE html>
+
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>WARNMEX - Prevención y Protección Civil</title>
+
+    <link rel="stylesheet" href="styleES.css?v=20260330n">
+
+    <!-- TEMP DISABLED authGuard.js for login debug -->\n    <script src="authGuard.js?v=20260330n" defer></script>
+    <script src="scriptES.js?v=20260330n" defer></script>
+
+
+    <link rel='stylesheet' href='profileMenu.css?v=20260330n'>
+    <link rel="stylesheet" href="logout-btn.css?v=20260330" />
+</head>
+
+<body>
+
+    <header class="header">
+
+        <a href="#" class="logo"><img src="Logo.png" alt="Logo WARNMEX"></a>
+
+        <nav class="nav">
+
+            <button class="menu-toggle" aria-label="Abrir menú">&#9776;</button>
+
+            <div class="nav-links">
+                
+                <a href="index.html">Volver a Página inicial</a>
+                <a href="CatProd.html">Catálogo de productos</a>
+                <a href="serv.html">Servicios</a>
+                <a href="Cap.html">Capacitaciones</a>
+                <a href="SAC.html">SAC</a>
+
+            </div>
+
+        </nav>
+
+    </header>
+
+
+
+    <main>
+
+        <section class="bienvenida">
+
+                      <p class="mensaje">
+
+                <strong><em>¡Bienvenido <span id="empresaSesion">empresa registrada</span> a WARNMEX Prevencion y Proteccion Civil!</em></strong><br></p>
+
+                <p class="mensaje2">Nos complace recibir a su empresa en nuestra plataforma. En WARNMEX trabajamos con compromiso y profesionalismo para garantizar la seguridad, el cumplimiento normativo y la prevención de riesgos en su organización.<br>
+
+                Nuestro objetivo es brindarle un servicio eficiente, transparente y adaptado a sus necesidades, acompañándolo en cada paso para asegurar un entorno laboral más seguro y confiable.
+
+            </p>
+
+        </section>
+         <section class="recomendaciones">
+
+            <h2>Recomendaciones de seguridad</h2>
+
+            <div class="consejo">
+
+                <h3>Consejo Preventivo Empresarial</h3>     
+
+            <img src="recomendacion.jpg" alt="Recomendaciones">
+            <p>Implemente inspecciones regulares de equipos eléctricos y sistemas de ventilación en su empresa para prevenir incendios. Un mantenimiento preventivo no solo cumple con normativas de seguridad, sino que también minimiza interrupciones en la producción y protege a sus empleados. Recuerde, la prevención es la clave para un entorno laboral seguro y productivo.</p>
+
+            </div>
+
+        </section>
+
+        <section class="novedades">
+
+            <h2>Novedades</h2>
+
+            <div class="novedad-item">
+
+                <img src="cuidado.jpeg" alt="Extintor Novawarn">
+
+                <div class="descripcion">
+
+                    <h3>Descubre el Nuevo Extintor Versátil NOVAWARN</h3>
+
+                    <p>El extintor NOVAWARN es una herramienta innovadora diseñada para apagar diversos tipos de fuego de manera eficiente y segura. Sus ventajas incluyen:</p>
+
+                    <ul>
+
+                        <li><strong>Fuego Tipo A:</strong> Provocado por basura, papel y madera. NOVAWARN actúa rápidamente para sofocar estos incendios comunes en entornos laborales.</li>
+
+                        <li><strong>Fuego Tipo B:</strong> Líquidos y grasa. Ideal para cocinas, talleres y áreas industriales donde se manejan sustancias inflamables.</li>
+
+                        <li><strong>Fuego Tipo C:</strong> Equipo eléctrico. Seguro para usar en equipos electrónicos sin causar daños adicionales por agua o conductividad.</li>
+
+                    </ul>
+
+                    <p><strong>Beneficios:</strong> Versatilidad, facilidad de uso, mantenimiento mínimo, y capacidad para proteger vidas y propiedades en situaciones de emergencia. Incorpora tecnología avanzada para una extinción rápida y efectiva, reduciendo riesgos y costos asociados a incendios.</p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+        <footer>
+                <p>&copy; 2026 WARNMEX Prevención y Protección Civil. Todos los derechos reservados.</p>
+        </footer>
+
+        <!-- Diagnóstico de sesión: muestra el valor de la cookie PHPSESSID -->
+        <div id="diagnosticoSesion" style="background:#fff3cd;color:#856404;padding:8px 12px;margin:10px 0;border:1px solid #ffeeba;border-radius:5px;font-size:14px;"></div>
+        <script>
+            // Diagnóstico: mostrar valor de la cookie PHPSESSID
+            function getCookie(name) {
+                const v = document.cookie.match('(^|;) ?' + name + '=([^;]*)(;|$)');
+                return v ? v[2] : null;
+            }
+            const sesion = getCookie('PHPSESSID');
+            document.getElementById('diagnosticoSesion').textContent =
+                'Diagnóstico: PHPSESSID = ' + (sesion ? sesion : '[NO EXISTE]') +
+                ' | Dominio: ' + window.location.hostname;
+        </script>
+        <script src='profileMenu.js?v=20260330n'></script>
+</body>
+
+</html>
+

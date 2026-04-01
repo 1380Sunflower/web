@@ -1,0 +1,116 @@
+﻿<!DOCTYPE html>
+<html lang="es">
+<head>
+       
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inventario - WARNMEX</title>
+    <link rel="stylesheet" href="styleInv.css?v=20260402i">
+   
+      <link rel="stylesheet" href="styleA.css?v=20260402i">    
+    <link rel="stylesheet" href="profileMenu.css?v=20260402i">
+</head>
+<body>
+    <header class="header">
+        <a href="indexA.html" class="logo"><img src="Logo.png" alt="Logo WARNMEX"></a>
+        <nav class="nav">
+            <button class="menu-toggle" aria-label="Abrir menú">&#9776;</button>
+            <div class="nav-links">
+                <a href="index.html">Volver a Página inicial</a>
+                <a href="indexA.html">Inicio</a>
+                <a href="Rec.html">Recordatorios</a>
+                <a href="Rep.html">Reportes</a>
+                <a href="SACA.html">SAC</a>
+            </div>
+        </nav>
+    </header>
+
+    <main class="content">
+        <section class="dashboard">
+            <br><br><h1>Gestión de Inventario</h1>
+            <p>Controla el stock de productos para protección civil.</p>
+          
+
+            <!-- Forms and Query Section -->
+               <div class="forms-query-row">
+                    <!-- Forms Section -->
+                   <div class="section forms-section">
+                        <h2>Agregar/modificar artículo</h2>
+                        <!-- Agregar Artículo -->
+                         <div id="addSection">
+                            <form id="addForm" action="inv.php" method="POST" enctype="multipart/form-data">
+                                <input type="hidden" name="action" value="add">
+                                <input type="hidden" id="editId" name="id" value="">
+                                <label for="nombre">Nombre:</label>
+                                <input type="text" id="nombre" name="nombre" required>
+                                <label for="descripcion">Descripción:</label>
+                                <textarea id="descripcion" name="descripcion" required></textarea>
+                                <label for="cantidad">Cantidad:</label>
+                                <input type="number" id="cantidad" name="cantidad" min="0" required>
+                                <label for="precio">Precio:</label>
+                                <input type="number" id="precio" name="precio" min="0" step="0.01" required>
+                                <label for="categoria">Categoría:</label>
+                                <select id="categoria" name="categoria" required>
+                                    <option value="">Seleccionar</option>
+                                    <option value="extintores">Extintores</option>
+                                    <option value="senalizacion">Señalización</option>
+                                </select>
+                                <label for="imagen">Imagen:</label>
+                                <input type="file" id="imagen" name="imagen" accept="image/*">
+                                <div class="buttons">
+                                    <button type="submit" id="addBtn">Agregar</button>
+                                    <button type="button" id="modifyBtn" style="display:none;">Modificar</button>
+                                    <button type="button" id="cancelAdd">Cancelar</button>
+                                </div>
+                            </form>
+                        </div>
+                    </div>
+                <!-- Query Section -->
+                     <div class="section query-section">
+                        <h2>Consultar Inventario</h2>
+                        <div class="filters">
+                            <label for="searchNombre">Nombre:</label>
+                            <input type="text" id="searchNombre">
+                            <label for="searchCategoria">Categoría:</label>
+                            <select id="searchCategoria">
+                                <option value="">Todas</option>
+                                <option value="extintores">Extintores</option>
+                                <option value="senalizacion">Señalización</option>
+                            </select>
+                          
+                            
+                            <div class="search-buttons-row">
+                                <button id="searchBtn" type="button">Buscar</button>
+                                <button id="clearSearchBtn" type="button">Limpiar</button>
+                            </div>
+                        </div>
+                        <div class="query-table-wrap">
+                            <div class="tabla-scroll">
+                                <table id="inventoryTable">
+                                <thead>
+                                    <tr>
+                                        <th>ID</th>
+                                        <th>Nombre</th>
+                                        <th>Descripción</th>
+                                        <th>Cant.</th>
+                                        <th>Precio</th>
+                                        <th>Categoría</th>
+                                        <th>Acciones</th>
+                                    </tr>
+                                </thead>
+                                <tbody id="inventoryBody"></tbody>
+                                </table>
+                            </div>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script src='profileMenu.js?v=20260402i'></script>
+   <script src="scriptInv.js?v=20260402i"></script>
+    
+</body>
+</html>

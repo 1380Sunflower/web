@@ -1,0 +1,477 @@
+﻿<!DOCTYPE html>
+
+<html lang="es">
+
+<head>
+
+	<meta charset="UTF-8">
+
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+	<title>Catálogo de Productos - WARNMEX</title>
+
+	<link rel="stylesheet" href="styleCatProd.css?v=20260402n">
+
+	<script src="authGuard.js?v=20260402n" defer></script>
+
+	<link rel='stylesheet' href='profileMenu.css?v=20260402i'>
+</head>
+
+<body>
+
+	<header class="header">
+
+		<a href="#" class="logo"><img src="Logo.png" alt="Logo WARNMEX"></a>
+
+		<nav class="nav">
+
+			<button class="menu-toggle" aria-label="Abrir menú">&#9776;</button>
+
+			<div class="nav-links">
+				
+				<a href="index.html">Volver a Página inicial</a>
+
+				<a href="indexES.html">Inicio</a>
+
+				<a href="serv.html">Servicios</a>
+
+				<a href="Cap.html">Capacitaciones</a>
+
+				<a href="SAC.html">SAC</a>
+
+			</div>
+
+		</nav>
+
+	</header>
+
+	<main class="main">
+
+		<h1 class="titulo">Catálogo de Productos</h1>
+
+		<section class="catalogo">
+
+			<h2>Extintores</h2>
+
+			<div class="carrusel" id="carrusel-extintores">
+					
+				<div class="producto">
+
+					<img src="aerosol.jpg" alt="Aerosol">
+
+					<div class="precio">$350</div>
+
+					<div class="descripcion">Extintor tipo aerosol, portátil y fácil de usar.</div>
+
+					<button class="btn-producto" onclick="abrirPanelCarrito('1', 'Extintor Aerosol', 350, 'extintor', 'aerosol.jpg')">Agregar</button>
+
+				</div>
+
+				<div class="producto">
+
+					<img src="de emergencia.jpg" alt="De emergencia">
+
+					<div class="precio">$420</div>
+
+					<div class="descripcion">Extintor de emergencia para uso rápido.</div>
+
+					<button class="btn-producto" onclick="abrirPanelCarrito('2', 'Extintor de Emergencia Básico', 420, 'extintor', 'de emergencia.jpg')">Agregar</button>
+
+				</div>
+
+				<div class="producto">
+
+					<img src="Dioxido de c.jpg" alt="Dióxido de carbono">
+
+					<div class="precio">$780</div>
+
+					<div class="descripcion">Extintor de dióxido de carbono para fuegos eléctricos.</div>
+
+					<button class="btn-producto" onclick="abrirPanelCarrito('3', 'Extintor Dióxido de Carbono', 780, 'extintor', 'Dioxido de c.jpg')">Agregar</button>
+
+				</div>
+
+				<div class="producto">
+
+					<img src="emergencia.jpg" alt="Emergencia">
+
+					<div class="precio">$390</div>
+
+					<div class="descripcion">Extintor de emergencia, compacto y eficiente.</div>
+
+					<button class="btn-producto" onclick="abrirPanelCarrito('4', 'Extintor de Emergencia Compacto', 390, 'extintor', 'emergencia.jpg')">Agregar</button>
+
+				</div>
+
+				<div class="producto">
+
+					<img src="extintor clas K.jpg" alt="Clase K">
+
+					<div class="precio">$950</div>
+
+					<div class="descripcion">Extintor clase K para aceites y grasas.</div>
+
+					<button class="btn-producto" onclick="abrirPanelCarrito('5', 'Extintor Clase K', 950, 'extintor', 'extintor clas K.jpg')">Agregar</button>
+
+				</div>
+
+				<div class="producto">
+
+					<img src="extintor clase D.jpg" alt="Clase D">
+
+					<div class="precio">$1200</div>
+
+					<div class="descripcion">Extintor clase D para metales combustibles.</div>
+
+					<button class="btn-producto" onclick="abrirPanelCarrito('6', 'Extintor Clase D', 1200, 'extintor', 'extintor clase D.jpg')">Agregar</button>
+
+				</div>
+
+				<div class="producto">
+
+					<img src="extintorClaseABC.jpg" alt="Clase ABC">
+
+					<div class="precio">$650</div>
+
+					<div class="descripcion">Extintor multipropósito clase ABC.</div>
+
+					<button class="btn-producto" onclick="abrirPanelCarrito('7', 'Extintor Clase ABC', 650, 'extintor', 'extintorClaseABC.jpg')">Agregar</button>
+
+				</div>
+
+				<div class="producto">
+
+					<img src="Halotron.jpg" alt="Halotron">
+
+					<div class="precio">$1100</div>
+
+					<div class="descripcion">Extintor Halotron para equipos electrónicos.</div>
+
+					<button class="btn-producto" onclick="abrirPanelCarrito('8', 'Extintor Halotron', 1100, 'extintor', 'Halotron.jpg')">Agregar</button>
+
+				</div>
+
+			
+
+				<div class="producto">
+
+					<img src="Portatil.jpg" alt="Portátil">
+
+					<div class="precio">$480</div>
+
+					<div class="descripcion">Extintor portátil para vehículos y oficinas.</div>
+
+					<button class="btn-producto" onclick="abrirPanelCarrito('9', 'Extintor Portátil', 480, 'extintor', 'Portatil.jpg')">Agregar</button>
+
+				</div>
+
+				<div class="producto">
+
+					<img src="usorudo.jpg" alt="Uso rudo">
+
+					<div class="precio">$800</div>
+
+					<div class="descripcion">Extintor de uso rudo para ambientes industriales.</div>
+
+					<button class="btn-producto" onclick="abrirPanelCarrito('10', 'Extintor Uso Rudo', 800, 'extintor', 'usorudo.jpg')">Agregar</button>
+
+				</div>
+
+			</div>
+
+		</section>
+
+		<section class="catalogo">
+
+			<h2>Señalización</h2>
+
+			<div class="carrusel" id="carrusel-senalizacion">
+
+				<div class="producto">
+
+					<img src="altoVoltaje.jpg" alt="Alto voltaje">
+
+					<div class="precio">$120</div>
+
+					<div class="descripcion">Señal de alto voltaje para áreas eléctricas.</div>
+
+					<button class="btn-producto" onclick="abrirPanelCarrito('1', 'Señal de Alto Voltaje', 120, 'senalizacion', 'altoVoltaje.jpg')">Agregar</button>
+
+				</div>
+
+				<div class="producto">
+
+					<img src="cinta.jpg" alt="Cinta">
+
+					<div class="precio">$60</div>
+
+					<div class="descripcion">Cinta de señalización para delimitar zonas.</div>
+
+					<button class="btn-producto" onclick="abrirPanelCarrito('2', 'Cinta de Seguridad', 60, 'senalizacion', 'cinta.jpg')">Agregar</button>
+
+				</div>
+
+				<div class="producto">
+
+					<img src="discapacidad.jpg" alt="Discapacidad">
+
+					<div class="precio">$90</div>
+
+					<div class="descripcion">Señal para espacios de discapacidad.</div>
+
+				<button class="btn-producto" onclick="abrirPanelCarrito('3', 'Señal de Discapacidad', 90, 'senalizacion', 'discapacidad.jpg')">Agregar</button>
+
+				</div>
+
+				<div class="producto">
+
+					<img src="NoEstacionar.jpg" alt="No estacionar">
+
+					<div class="precio">$80</div>
+
+					<div class="descripcion">Señal de no estacionar para áreas restringidas.</div>
+
+					<button class="btn-producto" onclick="abrirPanelCarrito('4', 'Señal No Estacionar', 80, 'senalizacion', 'NoEstacionar.jpg')">Agregar</button>
+
+				</div>
+
+				<div class="producto">
+
+					<img src="peatonal.jpg" alt="Peatonal">
+
+					<div class="precio">$70</div>
+
+					<div class="descripcion">Señal de cruce peatonal.</div>
+
+					<button class="btn-producto" onclick="abrirPanelCarrito('5', 'Señal Peatonal', 70, 'senalizacion', 'peatonal.jpg')">Agregar</button>
+
+				</div>
+
+				<div class="producto">
+
+					<img src="personalAutorizado.jpg" alt="Personal autorizado">
+
+					<div class="precio">$100</div>
+
+					<div class="descripcion">Señal para personal autorizado únicamente.</div>
+
+					<button class="btn-producto" onclick="abrirPanelCarrito('6', 'Personal Autorizado', 100, 'senalizacion', 'personalAutorizado.jpg')">Agregar</button>
+
+				</div>
+
+				<div class="producto">
+
+					<img src="salidaEmergencia.png" alt="Salida de emergencia">
+
+					<div class="precio">$110</div>
+
+					<div class="descripcion">Señal de salida de emergencia.</div>
+
+					<button class="btn-producto" onclick="abrirPanelCarrito('7', 'Salida de Emergencia', 110, 'senalizacion', 'salidaEmergencia.png')">Agregar</button>
+
+				</div>
+
+				<div class="producto">
+
+					<img src="sanitarios.png" alt="Sanitarios">
+
+					<div class="precio">$60</div>
+
+					<div class="descripcion">Señal para sanitarios.</div>
+
+					<button class="btn-producto" onclick="abrirPanelCarrito('8', 'Señal de Sanitarios', 60, 'senalizacion', 'sanitarios.png')">Agregar</button>
+
+				</div>
+
+				<div class="producto">
+
+					<img src="senalamiento_alto.png" alt="Señalamiento alto">
+
+					<div class="precio">$95</div>
+
+					<div class="descripcion">Señal de alto para control vehícular.</div>
+
+					<button class="btn-producto" onclick="abrirPanelCarrito('9', 'Señal de Alto', 95, 'senalizacion', 'senalamiento_alto.png')">Agregar</button>
+
+				</div>
+
+
+				<div class="producto">
+
+					<img src="trafitambo.jpg" alt="Trafitambo">
+
+					<div class="precio">$130</div>
+
+					<div class="descripcion">Trafitambo para señalización temporal.</div>
+
+					<button class="btn-producto" onclick="abrirPanelCarrito('11', 'Trafitambo', 130, 'senalizacion', 'trafitambo.jpg')">Agregar</button>
+
+				</div>
+
+				<div class="producto">
+
+					<img src="valla.jpg" alt="Valla">
+
+					<div class="precio">$150</div>
+
+					<div class="descripcion">Valla para delimitar áreas de trabajo.</div>
+
+					<button class="btn-producto" onclick="abrirPanelCarrito('12', 'Valla de Delimitación', 150, 'senalizacion', 'valla.jpg')">Agregar</button>
+
+				</div>
+
+				<div class="producto">
+
+					<img src="vecinal.jpg" alt=" Alarma Vecinal">
+
+					<div class="precio">$75</div>
+
+					<div class="descripcion">Señal vecinal para zonas residenciales.</div>
+
+					<button class="btn-producto" onclick="abrirPanelCarrito('13', 'Señal Vecinal', 75, 'senalizacion', 'vecinal.jpg')">Agregar</button>
+
+				</div>
+
+				<div class="producto">
+
+					<img src="WatchYourStep.png" alt="Watch Your Step">
+
+					<div class="precio">$90</div>
+
+					<div class="descripcion">Señal de precaución: Watch Your Step.</div>
+
+					<button class="btn-producto" onclick="abrirPanelCarrito('14', 'Watch Your Step', 90, 'senalizacion', 'WatchYourStep.png')">Agregar</button>
+
+				</div>
+
+			</div>
+
+			<div style="display: flex; gap: 10px; margin-top: 20px; justify-content: center;">
+
+				<button class="btn" onclick="verCarrito()"><img src="carrito.png" alt="Carrito" style="height:24px;vertical-align:middle;"> Ver carrito</button>
+
+			</div>
+
+		</section>
+
+		<div id="panel-overlay" class="panel-overlay"></div>
+
+		<!-- Panel Carrito -->
+
+		<div class="panel-carrito">
+
+			<div style="display: flex; align-items: center; gap: 10px; margin-bottom: 20px; padding-bottom: 15px; border-bottom: 2px solid #e53935;">
+
+				<button type="button" style="background: none; border: none; font-size: 24px; cursor: pointer; padding: 0;" onclick="volverAlCatalogo(event)">&larr; Volver</button>
+
+				<h2 style="margin: 0; flex: 1;">Mi Carrito</h2>
+
+				<button type="button" class="cerrar-panel" onclick="cerrarPanelCarrito(event)">&times;</button>
+
+			</div>
+
+			<div id="items-carrito"></div>
+
+		</div>
+
+	</main>
+
+
+	<!-- Modal emergente -->
+
+	<div id="modal-overlay" class="modal-overlay"></div>
+
+	<div id="modal-contenido" class="modal-contenido">
+
+		<div id="modal-cuerpo">
+
+			<p id="modal-texto"></p>
+
+		</div>
+
+		<div style="display: flex; gap: 10px; margin-top: 20px; justify-content: center;">
+
+			<button id="modal-btn-imprimir" class="modal-btn" style="display: none; background: #000;" onclick="imprimirCotizacion()">&#128424; Imprimir</button>
+
+			<button id="modal-btn-descargar" class="modal-btn" style="display: none; background: #1565c0;" onclick="descargarCotizacion()">&#11015; Descargar</button>
+
+			<button id="modal-btn-enviar-correo" class="modal-btn" style="display: none; background: #00897b;" onclick="enviarCotizacionPorCorreo()">&#9993; Enviar por correo</button>
+
+			<button id="modal-btn-confirmar" class="modal-btn" style="display: none; background: #4CAF50;" onclick="confirmarPedido()">&#10003; Enviar pedido</button>
+
+			<button id="modal-btn-cancelar-pedido" class="modal-btn" style="display: none; background: #f44336;" onclick="cancelarPedido()">&#10007; Cancelar</button>
+
+			<button id="modal-btn-cerrar" class="modal-btn">Aceptar</button>
+
+		</div>
+
+	</div>
+
+	<!-- Modal Método de Pago -->
+
+	<div id="modal-pago-overlay" class="modal-pago-overlay"></div>
+
+	<div id="modal-pago-contenido" class="modal-pago-contenido">
+
+		<h2 style="margin-top: 0; color: #333;">Selecciona Método de Pago</h2>
+
+		<div class="pago-form">
+
+			<label for="metodo-pago-select" style="display: block; margin-bottom: 15px; font-weight: bold; color: #555;">Método de Pago:</label>
+
+			<select id="metodo-pago-select" class="pago-select">
+
+				<option value="">-- Selecciona una opción --</option>
+
+				<option value="Efectivo">💵 Efectivo</option>
+
+				<option value="Tarjeta">💳 Tarjeta</option>
+
+				<option value="Transferencia">🏦 Transferencia</option>
+
+			</select>
+
+		</div>
+
+		<div style="display: flex; gap: 15px; margin-top: 25px; justify-content: center;">
+
+			<button type="button" class="pago-btn pago-btn-cancelar" onclick="cerrarModalPago()">Cancelar</button>
+
+			<button type="button" class="pago-btn pago-btn-confirmar" onclick="confirmarMetodoPago()">Confirmar</button>
+
+		</div>
+
+	</div>
+
+
+
+	<script src="scriptCatProd.js?v=20260402w"></script>
+
+	<script>
+
+		// Asegurar que el carrito funciona
+
+		document.addEventListener('DOMContentLoaded', function() {
+
+			renderCarrito();
+
+			const overlay = document.getElementById('panel-overlay');
+
+			if (overlay) {
+
+				overlay.addEventListener('click', cerrarPanelCarrito);
+
+			}
+
+		});
+
+	</script>
+
+
+	<script src='profileMenu.js?v=20260402i'></script>
+</body>
+
+</html>
+
+
+

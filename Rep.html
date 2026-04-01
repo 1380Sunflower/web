@@ -1,0 +1,203 @@
+﻿<!DOCTYPE html>
+
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Reportes - WARNMEX</title>
+
+    <link rel="stylesheet" href="styleRep.css?v=20260330q">
+    <link rel="stylesheet" href="logout-btn.css?v=20260330" />
+
+    <script src="authGuard.js?v=20260330n" defer></script>
+    <script src="scriptRep.js?v=20260330g" defer></script>
+
+
+    <link rel='stylesheet' href='profileMenu.css?v=20260330i'>
+</head>
+
+<body>
+
+    <header class="header">
+
+        <a href="indexA.html" class="logo"><img src="Logo.png" alt="Logo WARNMEX"></a>
+
+        <nav class="nav">
+
+            <button class="menu-toggle" aria-label="Abrir menú">&#9776;</button>
+
+            <div class="nav-links">
+
+                <a href="index.html">Volver a Página inicial</a>
+                <a href="indexA.html">Inicio</a>
+                <a href="Rec.html">Recordatorios</a>
+                <a href="inv.html">Inventario</a>
+                <a href="SACA.html">SAC</a>
+
+            </div>
+
+        </nav>
+
+    </header>
+
+
+
+    <!-- Contenido principal -->
+
+    <main class="content">
+
+        <section class="dashboard">
+
+            <h1>Reportes </h1>
+
+            <p>Genera informes sobre ventas, capacitaciones, actividad del cliente y servicios solicitados.</p>
+
+<section class="reporte">
+    <div class="section" id="ventasSection">
+        <h2>Reporte de Ventas</h2>
+        <form id="ventasForm" action="Rep.php" method="POST">
+            <input type="hidden" name="action" value="ventas">
+            <label for="ventasFechaInicio">Fecha Inicio:</label>
+            <input type="date" id="ventasFechaInicio" name="fecha_inicio" required>
+            <label for="ventasFechaFin">Fecha Fin:</label>
+            <input type="date" id="ventasFechaFin" name="fecha_fin" required>
+            <label for="ventasIDProducto">ID de Producto (opcional):</label>
+            <input type="number" id="ventasIDProducto" name="producto_id" min="1">
+            <div class="buttons">
+                <button type="submit">Generar Informe</button>
+                <button type="button" class="exportar-btn" data-reporte="ventas">Exportar</button>
+                <button type="button" id="cancelVentas">Cancelar</button>
+            </div>
+        </form>
+        <div id="ventasResults" class="results"></div>
+    </div>
+    <div class="section" id="capacitacionesSection">
+        <h2>Reporte de Capacitaciones</h2>
+        <form id="capacitacionesForm" action="Rep.php" method="POST">
+            <input type="hidden" name="action" value="capacitaciones">
+            <label for="capFechaInicio">Fecha Inicio:</label>
+            <input type="date" id="capFechaInicio" name="fecha_inicio" required>
+            <label for="capFechaFin">Fecha Fin:</label>
+            <input type="date" id="capFechaFin" name="fecha_fin" required>
+            <label for="capId">ID de Capacitación (opcional):</label>
+            <input type="number" id="capId" name="capacitacion_id" min="1">
+            <div class="buttons">
+                <button type="submit">Generar Informe</button>
+                <button type="button" class="exportar-btn" data-reporte="capacitaciones">Exportar</button>
+                <button type="button" id="cancelCap">Cancelar</button>
+            </div>
+        </form>
+        <div id="capacitacionesResults" class="results"></div>
+    </div>
+    <div class="section" id="clienteSection">
+        <h2>Actividad del Cliente</h2>
+        <form id="clienteForm" action="Rep.php" method="POST">
+            <input type="hidden" name="action" value="cliente">
+            <label for="clienteId">ID del Cliente:</label>
+            <input type="number" id="clienteId" name="cliente_id" min="1" required>
+            <label for="clienteFechaInicio">Fecha Inicio:</label>
+            <input type="date" id="clienteFechaInicio" name="fecha_inicio" required>
+            <label for="clienteFechaFin">Fecha Fin:</label>
+            <input type="date" id="clienteFechaFin" name="fecha_fin" required>
+            <div class="buttons">
+                <button type="submit">Consultar</button>
+                <button type="button" class="exportar-btn" data-reporte="cliente">Exportar</button>
+               
+                <button type="button" id="cancelCliente">Cancelar</button>
+            </div>
+        </form>
+        <div id="clienteResults" class="results"></div>
+    </div>
+</section>
+<!-- Consultar Servicios Solicitados debajo de los reportes -->
+<div class="section" id="serviciosSection">
+    <h2>Servicios Solicitados</h2>
+    <div class="filters">
+        <div class="filtro-columna">
+            <label for="servFechaInicio">Fecha Inicio:</label>
+            <input type="date" id="servFechaInicio">
+        </div>
+        <div class="filtro-columna">
+            <label for="servFechaFin">Fecha Fin:</label>
+            <input type="date" id="servFechaFin">
+        </div>
+        <!--<div class="filtro-columna">
+            <label for="servCliente">Nombre del Cliente:</label>
+            <input type="text" id="servCliente" placeholder="Nombre">
+        </div>-->
+        <div class="filtro-columna">
+            <label for="servTipo">Tipo de Servicio:</label>
+            <select id="servTipo">
+                <option value="">Todos</option>
+                <option value="Mantenimiento">Programas internos</option>
+                <option value="Instalación">Planes de contingencia</option>
+                <option value="Inspección">Simulacros</option>
+                <option value="Recarga">Dictamenes</option>
+                <option value="Capacitación">Mantenimiento de extintores</option>
+                <option value="Otro">Otro</option>
+            </select>
+        </div>
+        <div class="filtro-columna">
+            <label for="servEstado">Estado:</label>
+            <select id="servEstado">
+                <option value="">Todos</option>
+                <option value="pendiente">Pendiente</option>
+                <option value="en proceso">En Proceso</option>
+                <option value="completado">Completado</option>
+                <option value="cancelado">Cancelado</option>
+            </select>
+        </div>
+    </div>
+    <div class="filtro-botones">
+        <button type="button" id="filtrarServ">Filtrar</button>
+        <button type="button" id="limpiarFiltros">Limpiar Filtros</button>
+        <button type="button" id="exportarExcelServ">Exportar Excel</button>
+    </div>
+        <div class="tabla-scroll">
+            <table id="serviciosTable">
+        <thead>
+            <tr>
+                <th>ID Servicio</th>
+                <th>Cliente</th>
+                <th>Fecha Solicitud</th>
+                <th>Tipo</th>
+                <th>Estado</th>
+                <th>Fecha Finalización</th>
+                <th>Observaciones</th>
+                <th>Acciones</th>
+            </tr>
+        </thead>
+        <tbody id="serviciosBody"></tbody>
+            </table>
+        </div>
+    <div id="serviciosPagination" class="pagination" style="display:flex;justify-content:center;gap:8px;margin-top:5px;"></div>
+
+    <div id="servicioDetalleModal" class="detalle-modal" aria-hidden="true">
+        <div class="detalle-modal-content" role="dialog" aria-modal="true" aria-labelledby="servicioDetalleTitulo">
+            <div class="detalle-modal-header">
+                <div class="detalle-head-text">
+                    <h3 id="servicioDetalleTitulo">Vista Detallada del Servicio</h3>
+                    <p id="servicioDetalleSubtitulo"></p>
+                </div>
+                <button type="button" id="closeServicioDetalle" class="detalle-close" aria-label="Volver al listado">Volver al listado</button>
+            </div>
+            <div id="servicioDetalleBody" class="detalle-modal-body"></div>
+        </div>
+    </div>
+        </div>
+
+    </main>
+
+
+
+
+
+    <script src='profileMenu.js?v=20260330i'></script>
+</body>
+
+</html>
+

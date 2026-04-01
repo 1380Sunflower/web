@@ -1,0 +1,45 @@
+/* Estilos para el formulario de logout en la navegación */
+.logout-form {
+  display: inline-flex !important;
+  margin: 0;
+  padding: 0;
+  align-items: center;
+}
+.logout-btn, .logout-btn:visited {
+  display: inline-flex !important;
+  align-items: center;
+  justify-content: center;
+  background: var(--color-principal, #e53935);
+  color: #fff !important;
+  border: none;
+  border-radius: 50%;
+  width: 40px;
+  height: 40px;
+  font-weight: 700;
+  font-size: 1.1em;
+  cursor: pointer;
+  text-decoration: none;
+  transition: background 0.2s;
+  margin-left: 0.5em;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+  z-index: 2000;
+}
+.logout-btn:hover, .logout-btn:focus {
+  background: #b71c1c;
+  color: #fff;
+  text-decoration: none;
+}
+.logout-btn-label {
+  display: none !important;
+}
+@media (max-width: 600px) {
+  .logout-btn {
+    width: 36px;
+    height: 36px;
+    font-size: 1em;
+    display: inline-flex !important;
+  }
+  .logout-form {
+    display: inline-flex !important;
+  }
+}
