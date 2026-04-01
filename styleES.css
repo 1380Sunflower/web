@@ -1,0 +1,828 @@
+/* styleES.css */
+
+
+
+/* Importar fuente Montserrat de Google Fonts */
+
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap');
+
+
+
+/* Reset básico */
+
+* {
+
+    margin: 0;
+
+    padding: 0;
+
+    box-sizing: border-box;
+
+}
+
+:root {
+
+    --barra-altura: 56px;
+
+}
+
+html {
+
+    height: 100%;
+
+    overflow: hidden;
+
+}
+
+
+
+body {
+
+    font-family: Arial, sans-serif;
+
+    line-height: 1.4;
+
+    color: #000;
+
+    background-color: #fff;
+
+    font-size: 15px;
+
+    font-weight: 400;
+
+    height: 100%;
+
+
+    overflow: hidden;
+
+}
+
+
+
+/* Header y Navbar */
+.header {
+
+  position: fixed;
+
+  top: 0;
+
+  left: 0;
+
+  width: 100%;
+
+  background: #111;
+
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+
+  z-index: 1000;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: space-between;
+
+  padding: 0.2rem 2rem;
+
+    min-height: var(--barra-altura);
+
+}
+
+.logo {
+
+  height: 28px;
+
+}
+
+
+
+.logo img {
+
+  height: 100%;
+
+}
+
+.nav {
+
+  display: flex;
+
+  align-items: center;
+
+}
+
+.nav-links {
+
+  display: flex;
+
+  gap: 1.5rem;
+
+}
+
+.nav-links a {
+
+  text-decoration: none;
+
+  font-family:  Arial;
+
+  color: #FFFFFF;
+
+  font-weight: 200;
+
+  font-size: 20px;
+
+  padding: 0.5rem 1.2rem;
+
+  margin: 20 8px;
+
+  transition: background 0.2s, color 0.2s;
+
+}
+
+.nav-links a:hover {
+
+  color: #FFD700;
+
+}
+
+.hamburger {
+
+    display: none;
+
+    flex-direction: column;
+
+    cursor: pointer;
+
+    margin-left: 1rem;
+
+}
+
+.hamburger span {
+
+    width: 25px;
+
+    height: 3px;
+
+    background: #FFD700;
+
+    margin: 3px 0;
+
+    color:black;
+
+    transition: var(--transition);
+
+}
+.menu-toggle {
+
+  display: none;
+
+  background: black;
+
+  border: none;
+
+  font-size: 1.5rem;
+
+  color: white;
+
+  cursor: pointer;
+
+  padding: 0.3rem 0.6rem;
+
+  z-index: 1300;
+
+  margin-left: auto;
+
+}
+
+/* Main content */
+
+main {
+
+    margin-top: var(--barra-altura);
+
+    padding: 0;
+
+    width: 100%;
+
+    text-align: center;
+
+    height: calc(100vh - (var(--barra-altura) * 2));
+
+    display: flex;
+
+    flex-direction: column;
+
+    overflow: hidden;
+
+
+}
+
+/* Sección Bienvenida */
+
+.bienvenida {
+
+    background-color: #F0EEEE;
+
+    flex: 2;
+
+    overflow: hidden;
+
+    padding: 0.4rem 2rem 0.3rem 2rem;
+
+    border-radius: 0;
+
+    margin-bottom: 0;
+
+    box-shadow: none;
+
+    display: flex;
+
+    flex-direction: column;
+
+    justify-content: center;
+
+    align-items: center;
+
+    text-align: center;
+
+    min-height: auto;
+
+}
+
+.bienvenida h1 {
+
+    color: #ff0000;
+
+    margin-bottom: 1rem;
+
+    font-size: 2rem;
+
+}
+
+.mensaje {
+
+    font-style: italic;
+
+    color: #000;
+
+    font-size: 1.2em;
+
+    line-height: 1.28;
+
+    text-align: center;
+}
+.mensaje2 {
+
+    color: #000;
+
+    font-size: 1.17em;
+
+    line-height: 1.28;
+
+    margin-top: 0.2rem;
+
+    text-align: center;
+
+}
+
+
+
+/* Sección Novedades */
+
+.novedades {
+
+    background-color: #D9D9D9;
+
+    color: #000;
+
+    flex: 3;
+
+    overflow: hidden;
+
+    padding: 0.3rem 0.5rem;
+
+    border-radius: 0;
+
+    margin-bottom: 0;
+
+    text-align: center;
+
+    min-height: auto;
+
+}
+
+.novedades h2 {
+
+    color: #000;
+
+    margin-bottom: 0.2rem;
+
+    font-size: 28px;
+
+    font-weight: 700;
+
+}
+
+.novedad-item {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 1.5rem;
+
+    justify-content: center;
+
+}
+
+.novedad-item img {
+
+    max-width: 160px;
+
+    height: auto;
+
+    border-radius: 8px;
+
+}
+
+.descripcion {
+
+    text-align: justify;
+
+    max-width: 1100px;
+
+    flex: 1;
+
+}
+
+.descripcion h3 {
+
+    color: #000;
+
+    margin-bottom: 0.2rem;
+
+    font-size: 22px;
+
+    font-weight: 600;
+
+}
+
+.descripcion p {
+
+    color: #000;
+
+    font-size: 17px;
+
+    line-height: 1.35;
+
+    margin-bottom: 0.2rem;
+
+}
+
+.descripcion ul {
+
+    margin-left: 1.2rem;
+
+    text-align: left;
+
+}
+
+.descripcion li {
+
+    margin-bottom: 0.15rem;
+
+    font-size: 17px;
+
+    color: #000;
+
+}
+
+.descripcion li strong {
+
+    font-weight: 600;
+
+}
+
+/* Sección Recomendaciones */
+
+.recomendaciones {
+
+    background-color: #fff;
+
+    flex: 2;
+
+    overflow: hidden;
+
+    padding: 0.8rem 2rem;
+
+    border-radius: 0;
+
+    margin-bottom: 0;
+
+    box-shadow: none;
+
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: center;
+
+    gap: 0.6rem;
+
+    text-align: center;
+
+    min-height: auto;
+
+}
+
+.recomendaciones h2 {
+
+    color: #ff0000;
+
+    margin-bottom: 0.5rem;
+
+    font-size: 24px;
+
+    font-weight: 700;
+
+}
+
+.consejo {
+
+    flex: 1;
+
+    max-width: 1100px;
+
+    display: flex;
+
+    flex-wrap: wrap;
+
+    align-items: flex-start;
+
+    gap: 0.8rem;
+
+}
+
+.consejo h3 {
+
+    color: #000;
+
+    margin-bottom: 0.2rem;
+
+    font-size: 20px;
+
+    font-weight: 600;
+
+    width: 100%;
+
+}
+
+.consejo p {
+
+    color: #000;
+
+    font-size: 16px;
+
+    line-height: 1.35;
+
+    margin-bottom: 0.2rem;
+
+    text-align: justify;
+
+    flex: 1;
+
+    min-width: 220px;
+
+}
+
+.recomendaciones img {
+
+    max-width: 220px;
+
+    height: auto;
+
+    border-radius: 8px;
+
+    flex-shrink: 0;
+
+    align-self: flex-start;
+
+}
+
+/* Footer */
+
+footer {
+
+    background-color: #111;
+
+    color: #fff;
+
+    text-align: center;
+
+    min-height: var(--barra-altura);
+
+    padding: 0 1rem;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    width: 100%;
+
+    height: var(--barra-altura);
+
+    min-height: var(--barra-altura);
+
+}
+
+/* Responsive */
+
+@media (min-width: 701px) {
+
+    main {
+
+        display: flex;
+
+        flex-direction: row;
+
+        flex-wrap: wrap;
+
+        align-content: stretch;
+
+    }
+
+    .bienvenida {
+
+        flex: 0 0 50%;
+
+        width: 50%;
+
+        order: 1;
+
+    }
+
+    .recomendaciones {
+
+        flex: 0 0 50%;
+
+        width: 50%;
+
+        order: 2;
+
+    }
+
+    .novedades {
+
+        flex: 1 0 100%;
+
+        width: 100%;
+
+        order: 3;
+
+    }
+
+}
+
+@media (max-width: 900px) {
+
+    .navbar {
+
+        padding: 0.5rem 1rem;
+
+    }
+
+
+
+    .nav-links {
+
+        gap: 1rem;
+
+    }
+
+
+
+    .nav-links a {
+
+        font-size: 28px;
+
+    }
+
+}
+
+
+
+@media (max-width: 700px) {
+
+    .nav-links {
+
+        flex-direction: column;
+
+        position: absolute;
+
+        top: 100%;
+
+        right: 0;
+
+        background: #000;
+
+        width: auto;
+
+        box-shadow: 0 2px 8px rgba(0, 0, 0, 0.12);
+
+        display: none;
+
+        padding: 0.1rem;
+
+        margin: 0;
+
+        gap: 0;
+
+    }
+
+    .nav-links.active {
+
+        display: flex;
+
+    }
+
+    .nav-links a {
+
+        color: #fff;
+
+        font-size: 20px;
+
+        padding: 0.1rem 0.5rem;
+
+        white-space: nowrap;
+
+        margin: 0;
+
+    }
+
+    .nav-links a:hover {
+
+        color: #FFD700;
+
+    }
+
+    .menu-toggle {
+
+        display: block;
+
+    }
+
+    main {
+
+        padding: 0;
+
+    }
+
+
+
+    .novedad-item {
+
+        flex-direction: column;
+
+        text-align: center;
+
+    }
+
+
+
+    .novedad-item img {
+
+        max-width: 100%;
+
+    }
+
+
+
+    .descripcion {
+
+        text-align: center;
+
+    }
+
+
+
+    .descripcion ul {
+
+        text-align: left;
+
+        display: inline-block;
+
+    }
+
+
+
+    .recomendaciones img {
+
+        max-width: 100%;
+
+    }
+
+    .consejo {
+
+        flex-direction: column;
+
+        align-items: center;
+
+    }
+
+    .consejo h3,
+
+    .consejo p {
+
+        width: 100%;
+
+    }
+
+
+
+    .novedades h2,
+
+    .recomendaciones h2 {
+
+        font-size: 28px;
+
+    }
+
+
+
+    .descripcion h3,
+
+    .consejo h3 {
+
+        font-size: 24px;
+
+    }
+
+}
+
+
+
+@media (max-width: 480px) {
+
+    .logo img {
+
+        height: 40px;
+
+    }
+
+
+
+    .nav-links a {
+
+        font-size: 18px;
+
+    }
+
+
+
+    .bienvenida,
+
+    .novedades,
+
+    .recomendaciones {
+
+        padding: 1rem;
+
+    }
+
+
+
+    .mensaje,
+
+    .descripcion p,
+
+    .descripcion li,
+
+    .consejo p {
+
+        font-size: 16px;
+
+    }
+
+
+
+    .novedades h2,
+
+    .recomendaciones h2 {
+
+        font-size: 24px;
+
+    }
+
+
+
+    .descripcion h3,
+
+    .consejo h3 {
+
+        font-size: 20px;
+
+    }
+
+}
+

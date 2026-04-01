@@ -1,0 +1,1026 @@
+@media (max-width: 700px) {
+    .nav-links {
+        display: none;
+        flex-direction: column;
+        position: absolute;
+        top: 100%;
+        right: 0;
+        background: #000;
+        width: auto;
+        box-shadow: 0 2px 8px rgba(0,0,0,0.12);
+        padding: 0.2rem;
+        margin: 0;
+        gap: 0.1rem;
+        z-index: 2000;
+    }
+    .nav-links.active {
+        display: flex;
+    }
+    .menu-toggle {
+        display: block;
+    }
+}
+.query-section {
+    border: 1px solid #444;
+    border-radius: 8px;
+    box-sizing: border-box;
+    background: #fff;
+    width: 83.3333%; /* 5/6 del ancho */
+    margin-left: auto;
+    margin-right: auto;
+}
+.section .buttons button[type="submit"] {
+    background: #003d82;
+    color: #fff;
+}
+.section .buttons #modifyBtn {
+    background: #003d82;
+    color: #fff;
+    margin-left: 8px;
+    min-width: 80px;
+    max-width: 80px;
+    width: 80px;
+    padding: 6px 0;
+    font-size: 13px;
+    border-radius: 4px;
+    border: none;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+.section .buttons #modifyBtn:hover {
+    background: #002a5e;
+}
+
+.section .buttons button[type="submit"]:hover {
+    background: #002a5e;
+}
+.section .buttons button[type="button"] {
+    background: #b41626;
+    color: #fff;
+}
+.section .buttons button[type="button"]:hover {
+    background: #771414;
+}
+/* Fila horizontal para botones Buscar y Limpiar en filtros */
+.search-buttons-row {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    flex-direction: row;
+    gap: 10px;
+    justify-content: center;
+    margin-top: 4px;
+    margin-bottom: 4px;
+}
+.search-buttons-row button {
+    min-width: 80px;
+    max-width: 80px;
+    width: 80px;
+    padding: 6px 0;
+    font-size: 13px;
+    border-radius: 4px;
+    border: none;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+/* Botón pequeño para Guardar y Cancelar en edición */
+.btn-small {
+    min-width: 10px !important;
+    max-width: 20px !important;
+    width: 33% !important;
+    padding-left: 0.5em !important;
+    padding-right: 0.5em !important;
+    font-size: 12px !important;
+    box-sizing: border-box;
+}
+
+/* Filas de tabla de inventario más compactas */
+/*#inventoryTable th,
+#inventoryTable td {
+    padding-top: 2px;
+    padding-bottom: 2px;
+    height: 22px;
+    font-size: 13px;
+}
+#addForm,
+#editForm,
+#deleteForm {
+    max-width: 250px;
+    margin-left: auto;
+    margin-right: auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    border: 1px solid #444;
+    border-radius: 8px;
+    box-sizing: border-box;
+    padding: 12px 18px;
+    background: #fff;
+}
+/* Formularios más delgados */
+/*.forms-section {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    height: auto;
+    min-height: 0;
+    max-height: 340px;
+    padding-top: 8px;
+    padding-bottom: 8px;
+    justify-content: flex-start;
+}
+#addForm,
+#editForm,
+#deleteForm {
+    max-width: 250px;
+    margin-left: auto;
+    margin-right: auto;
+}
+/* Scroll horizontal para tablas como en Rep.html */
+/*.tabla-scroll {
+    overflow-x: scroll !important;
+    width: 100%;
+    margin-bottom: 0;
+    padding-bottom: 0;
+    border-bottom: none;
+    min-height: 18px;
+}
+.tabla-scroll::-webkit-scrollbar {
+    height: 16px;
+    background: #ededed;
+    border-radius: 8px;
+    display: block;
+}
+.tabla-scroll::-webkit-scrollbar-thumb {
+    background: #bdbdbd;
+    border-radius: 8px;
+    border: 3px solid #ededed;
+    min-width: 40px;
+    min-height: 16px;
+    box-shadow: 0 0 2px #888;
+}
+.tabla-scroll::-webkit-scrollbar-track {
+    background: #ededed;
+    border-radius: 8px;
+}
+.tabla-scroll table {
+    min-width: 600px;
+}
+/* Paginación estilo Rep.html */
+#inventoryPagination {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+    margin-top: 5px;
+}
+#inventoryPagination button,
+.section button,
+.section .filters button,
+#inventoryTable button {
+    background: #003d82 !important;
+    color: #fff !important;
+    border: none !important;
+    border-radius: 4px !important;
+    cursor: pointer;
+    transition: background 0.2s;
+    font-weight: 500;
+}
+#inventoryPagination button:hover:not(:disabled),
+.section button:hover:not(:disabled),
+.section .filters button:hover:not(:disabled),
+#inventoryTable button:hover:not(:disabled) {
+    background: #002a5e !important;
+    
+}
+#inventoryPagination button:disabled,
+.section button:disabled,
+.section .filters button:disabled,
+#inventoryTable button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+/* Unifica la fuente de los números de paginación con la de los botones */
+#inventoryPagination .pagination-info {
+    font-size: 0.7rem;
+    font-family: inherit;
+    font-weight: 200;
+    color: #222;
+    margin: 0 px;
+    letter-spacing: 0.5px;
+}
+/* Contorno para la sección de formularios */
+.forms-section {
+    border: 1px solid #170101d0;
+    width: 66.6667%; /* 2/3 del ancho */
+    margin-left: auto;
+    margin-right: auto;
+}
+/* Secciones ocultas por defecto */
+/*#editSection,
+#deleteSection {
+    display: none;
+}
+/* css/styleInv.css - Versión sin scroll, formularios compactos */
+
+/* Reset básico */
+/** {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body {
+    height: 100vh;
+    overflow-x: hidden;
+    overflow-y: auto;
+}
+
+html {
+    overflow-y: scroll;
+    overflow-x: hidden;
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+}
+
+html::-webkit-scrollbar {
+    display: none;
+}
+
+body::-webkit-scrollbar {
+    display: none;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.4;
+    color: #333;
+    background-color: #f4f4f4;
+}
+
+:root {
+--barra-altura: 60px;
+    --footer-altura: 0px;
+}
+
+/* Header fijo */
+/*.header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: var(--barra-altura);
+    background-color: #000;
+    color: #fff;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20px;
+    z-index: 1000;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+}
+
+.logo img {
+    height: 50px;
+}
+
+.nav-links {
+    display: flex;
+    gap: 20px;
+}
+
+.nav-links a {
+    color: #fff;
+    text-decoration: none;
+    padding: 10px;
+    font-size: 18px;
+}
+
+/* Contenido sin scroll */
+/*.content {
+    margin-top: var(--barra-altura);
+    height: calc(100vh - var(--barra-altura));
+    overflow: hidden;
+    padding: 0;
+    max-width: 50%;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+}
+
+.content::-webkit-scrollbar {
+    display: none;
+}
+
+.dashboard {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    padding: 0;
+}
+
+.dashboard h1 {
+    text-align: center;
+    margin-bottom: 4px;
+    font-size: 22px;
+}
+
+.dashboard p {
+    text-align: center;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+/* Toggle button */
+/*#toggleAddBtn {
+    width: 50%;
+    padding: 10px;
+    background: #003d82;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 15px;
+    cursor: pointer;
+    margin-bottom: 6px;
+    height: 42px;
+}
+#toggleAddBtn:hover {
+    background: #002a5d;
+}
+
+/* Forms-row sin scroll */
+/*.forms-row {
+    flex: 1;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 6px;
+    height: 100%;
+    overflow: hidden;
+}
+
+/* Secciones compactas */
+/*.section {
+    background: #fff;
+    border-radius: 6px;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+    padding: 4px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    height: 500%;
+}
+
+
+/* Botones generales: azul */
+.section button,
+.section .filters button,
+#inventoryTable button,
+#inventoryPagination button {
+    background: #003d82 !important;
+    color: #fff !important;
+    border: none !important;
+    border-radius: 6px !important;
+    cursor: pointer;
+    transition: background 0.2s;
+    font-weight: 500;
+    min-width: 0;
+    width: 50px;
+    padding: 6px 18px;
+    margin: 0 auto 4px auto;
+    display: block;
+    text-align: center;
+    box-sizing: border-box;
+    white-space: nowrap;
+}
+.section button:hover:not(:disabled),
+.section .filters button:hover:not(:disabled),
+#inventoryTable button:hover:not(:disabled),
+#inventoryPagination button:hover:not(:disabled) {
+    background: #002a5e !important;
+}
+.section button:disabled,
+.section .filters button:disabled,
+#inventoryTable button:disabled,
+#inventoryPagination button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+/* Botones Cancelar y Limpiar: rojo oscuro */
+.section button#cancelAdd,
+.section button#cancelEdit,
+.section button#cancelDelete,
+.section .filters button#clearSearchBtn {
+    background: #dd4a4a !important;
+    color: #fff !important;
+    border: none !important;
+    border-radius: 6px !important;
+    min-width: 0;
+    width: auto;
+    padding: 6px 18px;
+    margin: 0 auto 4px auto;
+    display: block;
+    text-align: center;
+    box-sizing: border-box;
+    white-space: nowrap;
+}
+.section button#cancelAdd:hover,
+.section button#cancelEdit:hover,
+.section button#cancelDelete:hover,
+.section .filters button#clearSearchBtn:hover {
+    background: #c52f2f !important;
+}
+  
+/* Formularios más delgados */
+forms-section {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    height: auto;
+    min-height: 0;
+    max-height: 340px;
+    padding-top: 8px;
+    padding-bottom: 8px;
+    justify-content: flex-start;
+}
+.section textarea {
+    height: 40px !important;
+    resize: none;
+}
+
+.section .filters {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+}
+
+.section .filters input, .section .filters select {
+    height: 20px;
+    padding: 2px 4px;
+    font-size: 10px;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.section .filters button {
+    height: 22px;
+    min-width: 0;
+    width:33%;
+    padding: 2px 2px;
+    font-size: 11px;
+    margin-top: 2px;
+    white-space: nowrap;
+    display: inline-block;
+    box-sizing: border-box;
+}
+
+.section .buttons {
+    margin-top: auto;
+    padding-top: 4px;
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.section .buttons button,
+.section .buttons button[type="submit"],
+.section .buttons button[type="button"] {
+    min-width: 0px;
+    max-width: 80px;
+    width: 80px;
+    padding: 6px 0;
+    font-size: 10px;
+    border-radius: 4px;
+    border: none;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.section button {
+    padding: 6px 18px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 13px;
+    font-weight: bold;
+    white-space: nowrap;
+    width: auto;
+    min-width: 50px;
+    box-sizing: border-box;
+    transition: background 0.2s, box-shadow 0.2s;
+}
+
+.section button[type="submit"] {
+    background: #003d82;
+    color: white;
+}
+.section button[type="submit"]:hover {
+    background: #002a5d;
+}
+
+
+/* Tabla sin scroll por defecto */
+/*.query-table-wrap {
+        flex: 1;
+        overflow: hidden;
+}
+*/
+@media (max-width: 900px) {
+    .dashboard {
+        max-height: 90vh !important;
+        min-height: 120px;
+        overflow-y: auto !important;
+        overflow-x: hidden !important;
+        width: 100vw !important;
+    }
+    .query-table-wrap, .tabla-scroll {
+        overflow-y: unset !important;
+        max-height: unset !important;
+        min-height: unset !important;
+        height: unset !important;
+        width: 100%;
+        background: #fff;
+    }
+    
+}
+
+#inventoryTable {
+    width: 100%;
+    height: 100%;
+    table-layout: fixed;
+    border-collapse: collapse;
+}
+
+#inventoryTable th, #inventoryTable td {
+    padding: 1px 1px;
+    border: 1px solid #ddd;
+    font-size: 9px;
+    text-align: left;
+    vertical-align: middle;
+    height: 10px;
+    overflow: hidden;
+    line-height: 1;
+}
+
+#inventoryTable th {
+    position: sticky;
+    top: 0;
+    background: #f2f2f2;
+    font-weight: bold;
+    font-size: 9px;
+    z-index: 2;
+}
+
+#inventoryTable button {
+    padding: 2px 6px;
+    font-size: 10px;
+    margin: 0 1px 1px 0;
+    border-radius: 3px;
+}
+
+/* .add-edit-row responsive - NO scroll mobile */
+/*.forms-query-row {
+  display: flex;
+  gap: 6px;
+  overflow: hidden;
+  height: 100%;
+}
+
+.forms-query-row .forms-section {
+    flex: 0 0 260px;
+    min-width: 180px;
+    max-width: 280px;
+}
+.forms-query-row .query-section {
+    flex: 0 0 260px;
+    min-width: 180px;
+    max-width: 280px;
+}
+
+.add-edit-row .section {
+  flex: 1;
+  min-width: 0; /* permite shrink */
+
+
+/* Responsive */
+/*@media (max-width: 1200px) {
+    .forms-query-row {
+        flex-direction: column;
+        gap: 8px;
+    }
+    .forms-row {
+        grid-template-columns: 1fr 1fr;
+        grid-template-rows: auto 1fr;
+    }
+    #querySection {
+        grid-column: 1 / -1;
+        grid-row: 3;
+    }
+}
+*/
+@media (max-width: 768px) {
+            .forms-query-row .forms-section,
+            .forms-query-row .query-section {
+                padding-left: 4px !important;
+                padding-right: 4px !important;
+                max-width: 90vw !important;
+            }
+            #addForm, #editForm, #deleteForm {
+                padding-left: 4px !important;
+                padding-right: 4px !important;
+                max-width: 90vw !important;
+            }
+        html, body {
+            height: auto !important;
+            min-height: 0 !important;
+            max-height: none !important;
+            overflow-x: hidden !important;
+            overflow-y: auto !important;
+        }
+        .content {
+            height: 100vh !important;
+            min-height: 100vh !important;
+            max-height: 100vh !important;
+            overflow-y: scroll !important;
+            /*-webkit-overflow-scrolling: touch;
+            scrollbar-width: auto !important;*/
+            z-index: 10;
+        }
+        .content::-webkit-scrollbar {
+            width: 14px;
+            background: #cfd8dc;
+            border-radius: 8px;
+        }
+        .content::-webkit-scrollbar-thumb {
+            background: #263238;
+            border-radius: 8px;
+            border: 3px solid #cfd8dc;
+        }
+    .forms-query-row .forms-section,
+    .forms-query-row .query-section {
+        flex: 1 1 100%;
+        min-width: 0;
+        max-width: 100%;
+        width: 100%;
+        margin-left: 0;
+        margin-right: 0;
+        height: auto !important;
+        max-height: none !important;
+        overflow: visible !important;
+    }
+    :root {
+        --barra-altura: 60px;
+    }
+    .header {
+        padding: 5px 10px;
+    }
+    .logo img {
+        height: 40px;
+    }
+    .content {
+        padding: 4px;
+        overflow-y: auto !important;
+        overflow-x: hidden !important;
+        height: calc(100vh - var(--barra-altura));
+    }
+    }
+    .forms-row {
+        grid-template-columns: 1fr;
+        grid-template-rows: auto;
+    }
+    #querySection {
+        grid-row: -1;
+    }
+}
+
+/* css/styleInv.css - Versión sin scroll, formularios compactos */
+
+/* Reset básico */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body {
+    height: 100vh;
+    overflow: hidden;
+}
+
+html {
+    overflow-y: scroll;
+    overflow-x: hidden;
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+}
+
+html::-webkit-scrollbar {
+    display: none;
+}
+
+body::-webkit-scrollbar {
+    display: none;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.4;
+    color: #333;
+    background-color: #f4f4f4;
+}
+
+:root {
+--barra-altura: 60px;
+    --footer-altura: 0px;
+}
+
+/* Header fijo */
+.header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: var(--barra-altura);
+    background-color: #000;
+    color: #fff;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20px;
+    z-index: 1000;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+}
+
+.logo img {
+    height: 50px;
+}
+
+.nav-links {
+    display: flex;
+    gap: 20px;
+}
+
+.nav-links a {
+    color: #fff;
+    text-decoration: none;
+    padding: 10px;
+    font-size: 18px;
+}
+
+/* Contenido sin scroll */
+
+.content {
+    margin-top: var(--barra-altura);
+    height: calc(100vh - var(--barra-altura));
+    overflow: hidden;
+    padding: 0;
+    max-width: 100%;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+}
+
+.content::-webkit-scrollbar {
+    display: none;
+}
+
+.dashboard {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    padding: 0;
+}
+
+.dashboard h1 {
+    text-align: center;
+    margin-bottom: 4px;
+    font-size: 22px;
+}
+
+.dashboard p {
+    text-align: center;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+/* Toggle button */
+#toggleAddBtn {
+    width: 50%;
+    padding: 10px;
+    background: #003d82;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 15px;
+    cursor: pointer;
+    margin-bottom: 6px;
+    height: 42px;
+}
+
+/* Forms-row sin scroll */
+.forms-row {
+    flex: 1;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 6px;
+    height: 100%;
+    overflow: hidden;
+}
+
+/* Secciones compactas */
+.section {
+    background: #fff;
+    border-radius: 6px;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+    padding: 4px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+}
+
+.section h2 {
+    font-size: 14px;
+    margin-bottom: 4px;
+    font-weight: bold;
+    height: 20px;
+}
+
+.section label {
+    font-size: 10px;
+    font-weight: bold;
+    margin-bottom: 1px;
+    line-height: 1.1;
+}
+
+.section input, .section select, .section textarea {
+    width: 100%;
+    padding: 2px 4px;
+    border: 1px solid #ccc;
+    border-radius: 3px;
+    font-size: 10px;
+    margin-bottom: 2px;
+    box-sizing: border-box;
+    height: 18px;
+}
+
+.section textarea {
+    height: 40px !important;
+    resize: none;
+}
+
+.section .filters {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+}
+
+.section .filters input, .section .filters select {
+    height: 20px;
+    padding: 2px 4px;
+    font-size: 10px;
+}
+
+.section .filters button {
+    height: 22px;
+    padding: 2px 8px;
+    font-size: 11px;
+    margin-top: 2px;
+}
+
+.section .buttons {
+    margin-top: auto;
+    padding-top: 4px;
+    display: flex;
+    gap: 6px;
+}
+
+.section button {
+    flex: 1;
+    padding: 4px 8px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 10px;
+    font-weight: bold;
+}
+
+.section button[type="submit"] {
+    background: #21075d;
+    color: white;
+}
+
+.section button[type="button"] {
+    background: #dc3545;
+    color: white;
+}
+
+/* Tabla sin scroll */
+.query-table-wrap {
+    flex: 1;
+    overflow: hidden;
+}
+
+#inventoryTable {
+    width: 80%;
+    height: 50%;
+    table-layout: fixed;
+    border-collapse: collapse;
+}
+
+#inventoryTable th, #inventoryTable td {
+    padding: 1px 1px;
+    border: 1px solid #ddcccc;
+    font-size: 9px;
+    text-align: left;
+    vertical-align: top;
+    height: 10px;
+    overflow: hidden;
+}
+
+#inventoryTable th {
+    position: sticky;
+    top: 0;
+    background: #f2f2f2;
+    font-weight: bold;
+    font-size: 9px;
+    z-index: 2;
+}
+
+#inventoryTable button {
+    padding: 2px 6px;
+    font-size: 10px;
+    margin: 0 1px 1px 0;
+    border-radius: 3px;
+}
+
+/* .add-edit-row responsive - NO scroll mobile */
+.forms-query-row {
+  display: flex;
+  gap: 6px;
+  overflow: hidden;
+  height: 80%;
+}
+
+.forms-query-row .forms-section {
+  flex: 0.6;
+  min-width: 0;
+}
+.forms-query-row .query-section {
+  flex: 1;
+  min-width: 0;
+}
+
+.add-edit-row .section {
+  flex: 1;
+  min-width: 0; /* permite shrink */
+}
+
+/* Responsive */
+@media (max-width: 1200px) {
+    .forms-query-row {
+        flex-direction: column;
+        gap: 8px;
+    }
+    .forms-row {
+        grid-template-columns: 1fr 1fr;
+        grid-template-rows: auto 1fr;
+    }
+    #querySection {
+        grid-column: 1 / -1;
+        grid-row: 3;
+    }
+}
+
+@media (max-width: 768px) {
+    :root {
+        --barra-altura: 60px;
+    }
+    .header {
+        padding: 5px 10px;
+    }
+    .logo img {
+        height: 40px;
+    }
+    .content {
+        padding: 4px;
+    }
+    .forms-row {
+        grid-template-columns: 1fr;
+        grid-template-rows: auto;
+    }
+    #querySection {
+        grid-row: -1;
+    }
+}

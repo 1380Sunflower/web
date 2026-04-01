@@ -1,0 +1,448 @@
+﻿<!DOCTYPE html>
+
+<html lang="es">
+
+<head>
+
+	<meta charset="UTF-8">
+
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+	<title>Test Carrito - WARNMEX</title>
+
+	<link rel="stylesheet" href="styleCatProd.css?v=20260401n">
+
+	<style>
+
+		body { padding-top: 100px; }
+
+		.test-section { max-width: 800px; margin: 40px auto; padding: 20px; background: #f5f5f5; border-radius: 8px; }
+
+		.test-btn { padding: 10px 20px; margin: 5px; cursor: pointer; }
+
+	</style>
+
+
+	<link rel='stylesheet' href='profileMenu.css?v=20260401n'>
+</head>
+
+<body>
+
+	<header class="header">
+
+		<a href="#" class="logo"><img src="Logo.png" alt="Logo WARNMEX"></a>
+
+		<nav class="nav">
+
+			<button class="menu-toggle" aria-label="Abrir menú">&#9776;</button>
+
+			<div class="nav-links">
+
+				<a href="index.html">Volver a Página inicial</a>
+
+				<a href="index.html">Inicio</a>
+
+				<a href="serv.html">Servicios</a>
+
+				<a href="Cap.html">Capacitaciones</a>
+
+				<a href="SAC.html">SAC</a>
+
+			</div>
+
+		</nav>
+
+	</header>
+
+
+
+	<div class="test-section">
+
+		<h2>Test del Carrito</h2>
+
+		<p>Haz clic en los botones para probar la funcionalidad del carrito:</p>
+
+		
+
+		<button class="test-btn" style="background: #e53935; color: white;" onclick="abrirPanelCarrito('test_1', 'Extintor Prueba 1', 350)">
+
+			Agregar Extintor Prueba
+
+		</button>
+
+		<button class="test-btn" style="background: #e53935; color: white;" onclick="abrirPanelCarrito('test_2', 'Señal Prueba 1', 120)">
+
+			Agregar Señal Prueba
+
+		</button>
+
+		<button class="test-btn" style="background: #000; color: white;" onclick="verCarrito()">
+
+			Ver Carrito
+
+		</button>
+
+		<button class="test-btn" style="background: #999;" onclick="localStorage.removeItem('carrito'); renderCarrito();">
+
+			Limpiar Carrito
+
+		</button>
+
+
+
+		<div id="debug" style="margin-top: 20px; padding: 15px; background: white; border-radius: 5px;">
+
+			<h3>Información de Debug:</h3>
+
+			<p id="debug-info"></p>
+
+		</div>
+
+	</div>
+
+
+
+	<!-- Panel Carrito -->
+
+	<div class="panel-carrito">
+
+		<button class="cerrar-panel" onclick="cerrarPanelCarrito()">?-</button>
+
+		<h2>Carrito de Compras</h2>
+
+		<div id="items-carrito"></div>
+
+		<button class="btn-finalizar" onclick="finalizarCompra()">Finalizar Compra</button>
+
+		<button class="btn-volver" onclick="volverAlCatalogo()">Volver al Catálogo</button>
+
+	</div>
+
+
+
+	<script>
+
+		// CARRITO DE COMPRAS
+
+		let carrito = JSON.parse(localStorage.getItem('carrito')) || [];
+
+
+
+		document.addEventListener('DOMContentLoaded', function() {
+
+			renderCarrito();
+
+			actualizarDebug();
+
+			
+
+			// Cerrar panel al hacer clic en el overlay
+
+			const panelCarrito = document.querySelector('.panel-carrito');
+
+			if (panelCarrito) {
+
+				panelCarrito.addEventListener('click', function(e) {
+
+					if (e.target === panelCarrito) {
+
+						cerrarPanelCarrito();
+
+					}
+
+				});
+
+			}
+
+
+
+			// Menú hamburguesa
+
+			const menuToggle = document.querySelector('.menu-toggle');
+
+			const navLinks = document.querySelector('.nav-links');
+
+			if (menuToggle) {
+
+				menuToggle.addEventListener('click', function(e) {
+
+					e.stopPropagation();
+
+					navLinks.classList.toggle('active');
+
+				});
+
+			}
+
+		});
+
+
+
+		function abrirPanelCarrito(productoId, nombre, precio) {
+
+			const carrito = JSON.parse(localStorage.getItem('carrito')) || [];
+
+			const indice = carrito.findIndex(item => item.id === productoId);
+
+
+
+			if (indice !== -1) {
+
+				carrito[indice].cantidad += 1;
+
+			} else {
+
+				carrito.push({
+
+					id: productoId,
+
+					nombre: nombre,
+
+					precio: parseFloat(precio),
+
+					cantidad: 1
+
+				});
+
+			}
+
+
+
+			localStorage.setItem('carrito', JSON.stringify(carrito));
+
+			renderCarrito();
+
+			document.querySelector('.panel-carrito').classList.add('active');
+
+			actualizarDebug();
+
+		}
+
+
+
+		function cerrarPanelCarrito() {
+
+			document.querySelector('.panel-carrito').classList.remove('active');
+
+		}
+
+
+
+		function verCarrito() {
+
+			renderCarrito();
+
+			document.querySelector('.panel-carrito').classList.add('active');
+
+		}
+
+
+
+		function volverAlCatalogo() {
+
+			document.querySelector('.panel-carrito').classList.remove('active');
+
+		}
+
+
+
+		function renderCarrito() {
+
+			const carrito = JSON.parse(localStorage.getItem('carrito')) || [];
+
+			const carritoItems = document.getElementById('items-carrito');
+
+
+
+			carritoItems.innerHTML = '';
+
+
+
+			if (carrito.length === 0) {
+
+				carritoItems.innerHTML = '<div style="padding: 20px; text-align: center; color: #999;">Tu carrito está vacío</div>';
+
+				return;
+
+			}
+
+
+
+			let total = 0;
+
+			let cantidadTotal = 0;
+
+
+
+			carrito.forEach((item, index) => {
+
+				const subtotal = item.precio * item.cantidad;
+
+				total += subtotal;
+
+				cantidadTotal += item.cantidad;
+
+
+
+				const itemHTML = `
+
+					<div style="border-bottom: 1px solid #ddd; padding: 10px; margin-bottom: 10px;">
+
+						<div style="font-weight: bold; margin-bottom: 5px;">${item.nombre}</div>
+
+						<div style="display: flex; justify-content: space-between; margin-bottom: 5px;">
+
+							<span>$${item.precio.toFixed(2)} x ${item.cantidad}</span>
+
+							<span style="color: #e53935; font-weight: bold;">$${subtotal.toFixed(2)}</span>
+
+						</div>
+
+						<div style="display: flex; gap: 5px;">
+
+							<button style="background: #EED249; border: none; padding: 5px 10px; cursor: pointer; border-radius: 3px;" onclick="actualizarCantidad(${index}, -1)">?^'</button>
+
+							<button style="background: #EED249; border: none; padding: 5px 10px; cursor: pointer; border-radius: 3px;" onclick="actualizarCantidad(${index}, 1)">+</button>
+
+							<button style="background: #e53935; color: white; border: none; padding: 5px 10px; cursor: pointer; border-radius: 3px; margin-left: auto;" onclick="eliminarItem(${index})">Eliminar</button>
+
+						</div>
+
+					</div>
+
+				`;
+
+				carritoItems.innerHTML += itemHTML;
+
+			});
+
+
+
+			const totalHTML = `
+
+				<div style="border-top: 2px solid #e53935; padding: 15px 0; text-align: right;">
+
+					<div style="margin-bottom: 10px;">
+
+						<span style="font-weight: bold;">Cantidad total: </span>
+
+						<span style="color: #e53935;">${cantidadTotal}</span>
+
+					</div>
+
+					<div>
+
+						<span style="font-weight: bold; font-size: 18px;">Total: </span>
+
+						<span style="color: #e53935; font-weight: bold; font-size: 18px;">$${total.toFixed(2)}</span>
+
+					</div>
+
+				</div>
+
+			`;
+
+			carritoItems.innerHTML += totalHTML;
+
+		}
+
+
+
+		function actualizarCantidad(index, delta) {
+
+			const carrito = JSON.parse(localStorage.getItem('carrito')) || [];
+
+			if (index >= 0 && index < carrito.length) {
+
+				carrito[index].cantidad += delta;
+
+				if (carrito[index].cantidad <= 0) {
+
+					carrito.splice(index, 1);
+
+				}
+
+				localStorage.setItem('carrito', JSON.stringify(carrito));
+
+				renderCarrito();
+
+				actualizarDebug();
+
+			}
+
+		}
+
+
+
+		function eliminarItem(index) {
+
+			const carrito = JSON.parse(localStorage.getItem('carrito')) || [];
+
+			carrito.splice(index, 1);
+
+			localStorage.setItem('carrito', JSON.stringify(carrito));
+
+			renderCarrito();
+
+			actualizarDebug();
+
+		}
+
+
+
+		function finalizarCompra() {
+
+			const carrito = JSON.parse(localStorage.getItem('carrito')) || [];
+
+			if (carrito.length === 0) {
+
+				alert('Tu carrito está vacío');
+
+				return;
+
+			}
+
+			const total = carrito.reduce((sum, item) => sum + (item.precio * item.cantidad), 0).toFixed(2);
+
+			alert('¡Pedido confirmado! Total: $' + total);
+
+			localStorage.removeItem('carrito');
+
+			volverAlCatalogo();
+
+			renderCarrito();
+
+			actualizarDebug();
+
+		}
+
+
+
+		function actualizarDebug() {
+
+			const carrito = JSON.parse(localStorage.getItem('carrito')) || [];
+
+			const panelActivo = document.querySelector('.panel-carrito').classList.contains('active');
+
+			document.getElementById('debug-info').innerHTML = `
+
+				<strong>Productos en carrito:</strong> ${carrito.length}<br>
+
+				<strong>Panel activo:</strong> ${panelActivo ? 'Sí ?o"' : 'No'}<br>
+
+				<strong>localStorage:</strong> ${carrito.length > 0 ? JSON.stringify(carrito).substring(0, 100) + '...' : 'Vacío'}
+
+			`;
+
+		}
+
+	</script>
+
+
+	<script src='profileMenu.js?v=20260401i'></script>
+</body>
+
+</html>
+
+
+

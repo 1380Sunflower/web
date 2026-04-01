@@ -1,0 +1,217 @@
+﻿<!DOCTYPE html>
+
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Servicios - WARNMEX</title>
+
+    <link rel="stylesheet" href="styleServ.css?v=20260319h">
+
+    <script src="authGuard.js?v=20260318n" defer></script>
+
+
+	<link rel='stylesheet' href='profileMenu.css?v=20260319i'>
+</head>
+
+<body>
+
+    <header class="header">
+
+        <a href="#" class="logo"><img src="Logo.jpeg" alt="Logo WARNMEX"></a>
+
+        <nav class="nav">
+
+            <button class="menu-toggle" aria-label="Abrir menú">&#9776;</button>
+
+            <div class="nav-links">
+
+                <a href="index.html">Volver a Página inicial</a>
+
+                <a href="indexES.html">Inicio</a>
+
+                <a href="CatProd.html">Catálogo</a>
+
+                <a href="Cap.html">Capacitaciones</a>
+
+                <a href="SAC.html">SAC</a>
+
+            </div>
+
+        </nav>
+
+    </header>
+
+    <main class="serv-main">
+
+        <section class="serv-top-layout">
+
+        <section class="servicios-list">
+
+            <div class="serv-card">
+
+                <div class="card-media"><img src="dictamen estructural.jpg" alt="Dictámenes"></div>
+
+                <div class="card-body">
+
+                    <h3>Dictámenes</h3>
+
+                    <p>Eléctrico, estructural e hidrosanitario.</p>
+
+                </div>
+
+            </div>
+
+            <div class="serv-card">
+
+                <div class="card-media"><img src="Capacitacion.png" alt="Planes de contingencia"></div>
+
+                <div class="card-body">
+
+                    <h3>Planes de contingencia</h3>
+
+                    <p>Desarrollo de procedimientos para responder a emergencias.</p>
+
+                </div>
+
+            </div>
+
+            <div class="serv-card">
+
+                <div class="card-media"><img src="comba.jpeg" alt="Simulacros"></div>
+
+                <div class="card-body">
+
+                    <h3>Simulacros</h3>
+
+                    <p>Evacuación, incendio, primeros auxilios y conflicto armado.</p>
+
+                </div>
+
+            </div>
+
+            <div class="serv-card">
+
+                <div class="card-media"><img src="ProgIntPC.jpg" alt="Programas internos"></div>
+
+                <div class="card-body">
+
+                    <h3>Programas internos de protección civil</h3>
+
+                    <p>Elaboración del PIPC para salvaguardar a su personal y bienes.</p>
+
+                </div>
+
+            </div>
+
+            <div class="serv-card">
+
+                <div class="card-media"><img src="recarga-extintores1.jpg" alt="Mantenimiento de extintores"></div>
+
+                <div class="card-body">
+
+                    <h3>Mantenimiento de extintores</h3>
+
+                    <p>Recarga, reparaciones y mantenimiento preventivo.</p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <section class="serv-right-panel">
+
+            <h1 class="titulo">Solicitar servicios de protección civil</h1>
+
+            <div class="intro-container">
+
+                <p class="intro-text">En WARNMEX, ofrecemos una variedad de servicios especializados en protección civil para garantizar la seguridad de su empresa y personal. A continuación, encontrará una lista de los servicios que ofrecemos junto con un formulario para solicitar el servicio que mejor se adapte a sus necesidades.</p>
+
+                <div class="grupo"><img src="grupo.jpeg" alt="Servicios WARNMEX"></div>
+
+            </div>
+
+            <section class="form-seccion">
+
+                <div class="form-wrapper form-wrapper-compact">
+
+                    <h2>Formulario de solicitud de servicio</h2>
+
+                    <form id="servForm">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <input type="text" id="empresa" name="empresa" required placeholder="Empresa *">
+                            </div>
+                            <div class="form-group">
+                                <input type="text" id="nombre" name="nombre" required placeholder="Nombre *">
+                            </div>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <input type="text" id="apellidoP" name="apellidoP" required placeholder="Apellido paterno *">
+                            </div>
+                            <div class="form-group">
+                                <input type="text" id="apellidoM" name="apellidoM" required placeholder="Apellido materno *">
+                            </div>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <input type="email" id="email" name="email" required placeholder="Correo electrónico *">
+                            </div>
+                            <div class="form-group">
+                                <input type="tel" id="telefono" name="telefono" required placeholder="Teléfono *">
+                            </div>
+                        </div>
+
+                        <div class="form-group form-group-full">
+								<select id="servicio" name="servicio" required title="Seleccione un servicio" aria-label="Seleccione un servicio">
+									<option value="">-- Seleccione un servicio --</option>
+								</select>
+
+                        </div>
+
+                        <div class="form-group form-group-full">
+                            <input type="date" id="fecha_requerida" name="fecha_requerida" placeholder="Fecha requerida">
+                        </div>
+
+                        <div class="form-actions">
+
+                            <button type="submit" class="btn solicitar">Enviar solicitud</button>
+
+                            <button type="button" class="btn cancelar" id="btnCancelar">Cancelar</button>
+
+                        </div>
+
+                        <div id="formMensaje" role="status" aria-live="polite"></div>
+
+                    </form>
+
+                </div>
+
+            </section>
+
+        </section>
+
+        </section>
+
+    </main>
+
+
+
+    <script src="scriptServ.js?v=20260318n"></script>
+
+
+	<script src='profileMenu.js?v=20260319i'></script>
+</body>
+
+</html>
+
+
+

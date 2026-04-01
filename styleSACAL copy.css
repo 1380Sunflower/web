@@ -1,0 +1,290 @@
+/* Ajuste para nav-links alineados a la izquierda y en una sola fila */
+.nav-links {
+  display: flex;
+  gap: 10px;
+  margin-right: 0;
+  margin-left: 0;
+  align-items: center;
+  flex: 1 1 auto;
+  justify-content: flex-start;
+}
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background: #f7f7f7;
+  overflow: hidden;
+}
+.header {
+
+  position: fixed;
+
+  top: 0;
+
+  left: 0;
+
+  width: 100%;
+
+  background: #000000;
+
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+
+  z-index: 1000;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: space-between;
+
+  padding: 0.05rem 2rem;
+
+    min-height: var(--barra-altura);
+
+}
+
+.logo {
+
+    height: 36px;
+
+}
+
+.logo img {
+
+  height: 100%;
+
+}
+
+.nav {
+
+  display: flex;
+
+  align-items: center;
+
+  margin-left: auto;
+
+}
+
+.nav-links {
+
+  display: flex;
+
+  gap: 1.5rem;
+
+}
+
+.nav-links a {
+
+  text-decoration: none;
+
+  font-family:  Arial;
+
+  color: #FFFFFF;
+
+  font-weight: 400;
+
+  font-size: 20px;
+
+  padding: 0.5rem 1rem;
+
+  transition: color 0.2s ease;
+
+}
+
+.nav-links a:hover {
+
+  color: #EED249;
+
+}
+
+.hamburger {
+
+    display: none;
+
+    flex-direction: column;
+
+    cursor: pointer;
+
+    margin-left: 1rem;
+
+}
+
+.hamburger span {
+
+    width: 25px;
+
+    height: 3px;
+
+    background: #FFD700;
+
+    margin: 3px 0;
+
+    color:black;
+
+    transition: var(--transition);
+
+}
+.menu-toggle {
+
+  display: none;
+
+  background: transparent;
+
+  border: none;
+
+  font-size: 2rem;
+
+  color: #FFFFFF;
+
+  cursor: pointer;
+
+  padding: 0.3rem 0.6rem;
+
+  z-index: 1300;
+
+  margin-left: auto;
+
+}
+
+@media (max-width: 800px) {
+  .menu-toggle {
+    display: block;
+  }
+  .nav-links {
+    width: 100%;
+  }
+}
+
+.main-container {
+  display: flex;
+  gap: 24px;
+  margin: 36px auto 0 auto;
+  max-width: 1000px;
+}
+.sidebar {
+  background: #fff;
+  border-radius: 8px;
+  padding: 10px;
+  min-width: 160px;
+  max-width: 180px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.07);
+}
+.inquiries-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+.inquiries-list li {
+  margin-bottom: 10px;
+}
+.inquiries-list button {
+  width: 100%;
+  background: #fff;
+  color: #222;
+  border: 1px solid #bbb;
+  border-radius: 6px;
+  padding: 8px 0;
+  font-size: 1rem;
+  cursor: pointer;
+  text-align: left;
+  margin-bottom: 6px;
+  transition: background 0.2s;
+}
+.inquiries-list button:hover {
+  background: #f3f3f3;
+}
+.response-panel {
+  background: #fff;
+  border-radius: 8px;
+  padding: 16px;
+  min-width: 320px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.07);
+}
+.response-panel.hidden {
+  display: none;
+}
+.field-row {
+  display: flex;
+  align-items: center;
+  margin-bottom: 10px;
+  gap: 8px;
+}
+.field label {
+  font-weight: 500;
+}
+.consulta-box {
+  background: #f1f1f1;
+  border-radius: 4px;
+  padding: 6px 10px;
+  min-height: 24px;
+}
+.buttons {
+  display: flex;
+  gap: 8px;
+  margin-top: 10px;
+}
+.btn {
+  background: #0d47a1;
+  color: #fff;
+  border: none;
+  border-radius: 4px;
+  padding: 4px 10px;
+  font-size: 0.92rem;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+.btn.primary {
+  background: #0d47a1;
+}
+.btn:hover {
+  background: #06235c;
+}
+
+
+
+.footer {
+  background: #111;
+  color: #fff;
+  text-align: center;
+  padding: 2px 0 2px 0;
+  margin-top: 0;
+  position: fixed;
+  left: 0;
+  bottom: 0;
+  width: 100%;
+  z-index: 1000;
+  font-size: 0.92rem;
+  min-height: 18px;
+  border-top: 1px solid #222;
+}
+.footer .container {
+  max-width: 900px;
+  margin: 0 auto;
+}
+/* Responsividad básica */
+@media (max-width: 800px) {
+  .main-container {
+    flex-direction: column;
+    gap: 12px;
+    margin: 36px 0 0 0;
+    max-width: 100%;
+  }
+  .sidebar, .response-panel {
+    min-width: 0;
+    max-width: 100%;
+    padding: 10px;
+  }
+  .header {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 10px 8px;
+  }
+  .nav-links {
+    flex-direction: column;
+    gap: 6px;
+    margin-top: 8px;
+  }
+  .footer {
+    padding: 14px 0 8px 0;
+  }
+}

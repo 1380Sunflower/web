@@ -1,0 +1,1403 @@
+.reporte, .reporte * {
+    font-size: 10px !important;
+}
+#serviciosSection,
+#serviciosSection * {
+    font-size: 10px !important;
+}
+@media (max-width: 1099px) {
+    #serviciosSection .filters {
+        flex-direction: column !important;
+        flex-wrap: nowrap !important;
+        gap: 0 !important;
+        align-items: stretch !important;
+        width: 100% !important;
+        min-width: 0 !important;
+        max-width: 100% !important;
+        margin-bottom: 3px !important;
+        
+    }
+    #serviciosSection .filtro-columna {
+            width: 100% !important;
+            min-width: 0 !important;
+            max-width: 100% !important;
+            margin-bottom: 0 !important;
+            margin-top: 0 !important;
+            padding-bottom: 0 !important;
+            padding-top: 0 !important;
+            gap: 0 !important;
+            min-height: 24px !important;
+    }
+        #serviciosSection .filtro-columna label {
+            margin-bottom: 0 !important;
+            margin-top: 0 !important;
+            font-size: 0.90em !important;
+            line-height: 1 !important;
+            min-height: 14px !important;
+        }
+        #serviciosSection .filtro-columna input,
+        #serviciosSection .filtro-columna select {
+            height: 8px !important;
+            padding: 0 3px !important;
+            font-size: 0.4em !important;
+            margin-bottom: 0 !important;
+            margin-top: 0 !important;
+            line-height: 1 !important;
+            min-height: 5px !important;
+        }
+}
+@media (max-width: 1099px) {
+    html, body {
+        height: auto !important;
+        min-height: 100vh !important;
+        overflow-x: hidden;
+        overflow-y: auto;
+    }
+    .content {
+        height: auto !important;
+        min-height: 60vh !important;
+        overflow-x: hidden;
+        overflow-y: auto;
+    }
+    #serviciosSection {
+        display: block !important;
+        overflow-x: visible !important;
+        overflow-y: visible !important;
+        max-height: none !important;
+        min-height: 200px;
+        padding: 6px 0 6px 0 !important;
+    }
+    #serviciosSection .tabla-scroll {
+        overflow-x: scroll !important;
+        width: 100%;
+        margin-bottom: 0;
+        padding-bottom: 0;
+        border-bottom: none;
+       
+        min-height: 18px;
+        /* Para navegadores Webkit */
+    }
+
+    #serviciosSection .tabla-scroll::-webkit-scrollbar {
+        height: 16px;
+        background: #ededed;
+        border-radius: 8px;
+        display: block;
+    }
+    #serviciosSection .tabla-scroll::-webkit-scrollbar-thumb {
+        background: #bdbdbd;
+        border-radius: 8px;
+        border: 3px solid #ededed;
+        min-width: 40px;
+        min-height: 16px;
+        box-shadow: 0 0 2px #888;
+    }
+    #serviciosSection .tabla-scroll::-webkit-scrollbar-track {
+        background: #ededed;
+        border-radius: 8px;
+    }
+    #serviciosSection table {
+        min-width: 600px;
+        width: max-content;
+        display: table !important;
+    }
+    #serviciosSection thead, #serviciosSection tfoot {
+        display: table-header-group !important;
+        width: 100%;
+        table-layout: fixed;
+    }
+    #serviciosSection th {
+        display: table-cell !important;
+    }
+    #serviciosSection tbody {
+        display: table-row-group !important;
+        max-height: none;
+        overflow-y: visible;
+        width: 100%;
+    }
+    #serviciosSection tr {
+        display: table-row !important;
+        width: auto;
+        table-layout: auto;
+    }
+    #serviciosPagination {
+        margin-top: 2px !important;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+}
+@media (max-width: 1099px) {
+    .reporte, .section {
+        display: block !important;
+        width: 100% !important;
+        max-width: 100% !important;
+        margin-left: 0 !important;
+        margin-right: 0 !important;
+    }
+}
+@media (min-width: 1100px) {
+    #serviciosSection {
+        overflow-x: auto !important;
+    }
+    #serviciosSection table {
+        min-width: 700px;
+        width: max-content;
+    }
+    #serviciosSection th:first-child,
+    #serviciosSection td:first-child {
+        width: 90px !important;
+        max-width: 90px !important;
+        text-align: center;
+    }
+    #serviciosSection th:nth-child(5),
+    #serviciosSection td:nth-child(5) {
+        width: 100px !important;
+        max-width: 100px !important;
+        text-align: center;
+    }
+    #serviciosPagination {
+        position: static !important;
+        margin-top: 10px !important;
+        display: flex !important;
+        justify-content: center !important;
+        gap: 8px !important;
+    }
+}
+@media (min-width: 1100px) {
+    #serviciosSection th:first-child, /* ID Servicio */
+    #serviciosSection td:first-child {
+        width: 70px !important;
+        max-width: 70px !important;
+        text-align: center;
+        padding-left: 2px;
+        padding-right: 2px;
+        padding-bottom: 2px;
+    }
+    #serviciosSection th:nth-child(5), /* Estado */
+    #serviciosSection td:nth-child(5) {
+        width: 80px !important;
+        max-width: 80px !important;
+        text-align: center;
+        padding-left: 2px;
+        padding-right: 2px;
+        padding-bottom: 2px;
+    }
+}
+/*
+// ESTADO ANTERIOR (flex, no grid):
+.reportes-row {
+    display: flex;
+    gap: 24px;
+    justify-content: center;
+    margin-bottom: 32px;
+    width: 100%;
+    flex-direction: column;
+    flex-wrap: wrap;
+}
+@media (min-width: 1100px) {
+    .reportes-row {
+        flex-direction: row;
+        flex-wrap: nowrap;
+    }
+}
+*/
+/* Reportes en fila horizontal en escritorio, columna en móvil */
+.reportes-row {
+    display: flex;
+    gap: 24px;
+    justify-content: center;
+    margin-bottom: 32px;
+    width: 100%;
+    flex-direction: column;
+    flex-wrap: wrap;
+}
+
+@media (min-width: 1100px) {
+    .reportes-row {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 24px;
+        justify-items: center;
+        align-items: stretch;
+    }
+    .reportes-row .section {
+        min-width: 0;
+        max-width: 100%;
+        width: 100%;
+    }
+}
+
+.reportes-row .section {
+    background: #fff;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.07);
+    padding: 24px 18px 18px 18px;
+    flex: 1 1 0;
+    min-width: 320px;
+    max-width: 420px;
+    margin-bottom: 0;
+}
+
+@media (max-width: 1100px) {
+    .reportes-row {
+        flex-direction: column;
+        gap: 18px;
+    }
+    .reportes-row .section {
+        max-width: 100%;
+        min-width: 0;
+    }
+}
+
+/* Botón Exportar individual */
+.exportar-btn {
+    background: #00a3a3;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    padding: 7px 18px;
+    margin: 0 8px 0 8px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+.exportar-btn:hover {
+    background: #007c7c;
+}
+
+/* Ajuste de botones en formularios de reporte */
+.reportes-row .buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 12px;
+}
+/* Botones de paginación de servicios con fondo gris */
+#serviciosPagination button {
+    background-color: #e0e0e0 !important;
+    color: #222;
+    border: 1px solid #bdbdbd;
+    border-radius: 4px;
+    padding: 6px 16px;
+    font-size: 1rem;
+    font-weight: 500;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+#serviciosPagination button:hover:not(:disabled) {
+    background-color: #bdbdbd !important;
+}
+#serviciosPagination button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+/* Botón Ver Detalles en azul específico */
+#serviciosBody button {
+    background-color: #003d82 !important;
+    color: #fff;
+}
+#serviciosBody button:hover {
+    background-color: #002a5e !important;
+}
+/* Color azul específico para botones individuales solicitados */
+#filtrarServ,
+#limpiarFiltros,
+#exportarExcelServ,
+#closeServicioDetalle {
+    background-color: #003d82 !important;
+}
+#filtrarServ:hover,
+#limpiarFiltros:hover,
+#exportarExcelServ:hover,
+#closeServicioDetalle:hover {
+    background-color: #002a5e !important;
+}
+/* Solo color de fondo para botones en .buttons */
+.buttons button {
+    background-color: #003d82 !important;
+}
+.buttons button:hover {
+    background-color: #002a5e !important;
+}
+.menu-toggle:hover, .menu-toggle:focus {
+    background: none !important;
+    outline: none;
+}
+/* Bordes para la tabla de servicios solicitados */
+#serviciosTable {
+    border-collapse: collapse;
+    width: 100%;
+    background: #fff;
+    table-layout: fixed;
+}
+#serviciosTable th:nth-child(1) { width: 8%; }
+#serviciosTable th:nth-child(2) { width: 14%; }
+#serviciosTable th:nth-child(3) { width: 12%; }
+#serviciosTable th:nth-child(4) { width: 11%; }
+#serviciosTable th:nth-child(5) { width: 10%; }
+#serviciosTable th:nth-child(6) { width: 12%; }
+#serviciosTable th:nth-child(7) { width: 21%; }
+#serviciosTable th:nth-child(8) { width: 12%; }
+#serviciosTable th, #serviciosTable td {
+    border: 1px solid #b0bec5;
+    padding: 8px 6px;
+    text-align: left;
+}
+
+#serviciosTable th {
+    background: #e3eaf2 !important;
+    font-weight: bold !important;
+    color: #1a237e !important;
+    font-size: 1.05em !important;
+    border-bottom: 2.5px solid #003d82 !important;
+    text-align: center !important;
+    letter-spacing: 0.02em;
+    vertical-align: middle;
+}
+#serviciosTable th {
+    background: #e3eaf2;
+    font-weight: bold;
+}
+.filtro-columna select option {
+    min-height: 32px;
+    padding-top: 8px;
+    padding-bottom: 8px;
+    font-size: 1em;
+}
+#serviciosSection .filters {
+    background: #f8fafc;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px 0 #0001;
+    padding: 18px 12px 12px 12px;
+    margin-bottom: 18px;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    overflow-x: auto;
+    gap: 14px;
+    max-width: 100%;
+    justify-content: flex-start;
+    align-items: flex-end;
+    overflow-x: auto;
+}
+.filtro-columna {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 0;
+    min-width: 110px;
+    max-width: 100%;
+    flex: 1 1 120px;
+}
+.filtro-columna label {
+    font-weight: 600;
+    margin-bottom: 5px;
+    color: #1a237e;
+    font-size: 1em;
+}
+.filtro-columna input,
+.filtro-columna select {
+    border: 1px solid #b0bec5;
+    border-radius: 6px;
+    padding: 3px 7px;
+    font-size: 0.93em;
+    background: #fff;
+    transition: border 0.2s;
+    height: 28px;
+    max-width: 220px;
+}
+.filtro-columna input:focus,
+.filtro-columna select:focus {
+    border: 1.5px solid #ce2320;
+    outline: none;
+}
+
+/* Mejor alineación y ancho para los botones de filtros de servicios solicitados */
+.filtro-botones {
+    display: flex;
+    flex-direction: row;
+    gap: 16px;
+    justify-content: flex-start;
+    align-items: center;
+    margin-top: 10px;
+    width: 100%;
+}
+.filtro-botones button {
+    min-width: 0;
+    max-width: none;
+    font-size: 13px;
+    border-radius: 8px;
+    box-shadow: none;
+    padding: 4px 10px;
+    line-height: 1.15;
+    white-space: nowrap;
+}
+form button,
+form input[type="button"],
+form input[type="submit"],
+form input[type="reset"] {
+    background-color: #ce2320 !important;
+    color: #fff !important;
+    border: none !important;
+    border-radius: 8px !important;
+    width: auto;
+    min-width: 0;
+    max-width: none;
+    padding: 4px 10px;
+    font-size: 13px;
+    line-height: 1.15;
+    white-space: nowrap;
+    font-weight: 500;
+    cursor: pointer;
+    transition: background 0.2s, box-shadow 0.2s;
+    margin-bottom: 2px;
+}
+form button:hover,
+form input[type="button"]:hover,
+form input[type="submit"]:hover,
+form input[type="reset"]:hover {
+    background-color: #8b1e1e !important;
+}
+#serviciosSection .filters > button {
+    min-width: 60px !important;
+    max-width: 90px !important;
+    padding: 3px 7px !important;
+    font-size: 14px !important;
+    margin-top: 10px;
+}
+body button {
+    background-color: #ce2320;
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    width: auto;
+    min-width: 0;
+    max-width: none;
+    padding: 4px 10px;
+    font-size: 13px;
+    line-height: 1.15;
+    white-space: nowrap;
+    font-weight: 500;
+    cursor: pointer;
+    transition: background 0.2s, box-shadow 0.2s;
+    margin-bottom: 2px;
+}
+body button:hover {
+    background-color: #8b1e1e;
+}
+/* Formularios de informes en fila */
+.informes {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 24px;
+    justify-content: center;
+    margin-bottom: 24px;
+}
+
+.informes .section {
+    width: 370px;
+    min-width: 300px;
+    flex: 1 1 320px;
+    margin-bottom: 0;
+}
+/* Formularios de reporte en fila */
+.reporte {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 24px;
+    justify-content: center;
+    margin-bottom: 24px;
+    width: 100%;
+}
+
+.reporte .section {
+    width: 320px;
+    min-width: 320px;
+    max-width: 320px;
+    flex: 0 0 320px;
+    margin-bottom: 0;
+    padding: 10px 12px;
+}
+
+.reporte .section input,
+.reporte .section select {
+    width: 100%;
+    padding: 5px 8px;
+    margin-bottom: 10px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 15px;
+}
+
+.informes .section {
+    padding: 10px 12px;
+}
+.informes .section input,
+.informes .section select {
+    width: 100%;
+    padding: 5px 8px;
+    margin-bottom: 10px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 15px;
+}
+
+@media (min-width: 1100px) {
+    #serviciosSection {
+        padding-top: 6px !important;
+        padding-bottom: 6px !important;
+        margin-bottom: 8px !important;
+        min-height: unset !important;
+        max-height: 150px !important;
+        overflow-y: auto !important;
+    }
+        flex-direction: column;
+        gap: 18px;
+        align-items: stretch;
+    }
+    .reporte .section {
+        width: 100%;
+        min-width: 0;
+        max-width: 100%;
+        flex: 1 1 100%;
+    }
+    /* Scroll horizontal para la tabla de servicios en móviles */
+    #serviciosSection {
+        overflow-x: auto;
+    }
+    #serviciosTable {
+        min-width: 700px;
+        width: max-content;
+        display: block;
+    }
+    .nav-links a {
+        line-height: 0.85;
+        padding: 4px 6px;
+        font-size: 0.97em;
+    }
+}
+@media (max-width: 768px) {
+    .nav-links {
+        top: 48px;
+        right: 0.5rem;
+        min-width: 110px;
+        width: 130px;
+        padding: 4px 0;
+        border-radius: 6px;
+    }
+    .nav-links a {
+        padding: 7px 8px;
+        font-size: 1em;
+    }
+}
+/* Ajustes de fuente y hover para barra de navegación */
+.nav-links a {
+    font-size: 1.25em;
+    transition: color 0.3s;
+}
+
+.nav-links a:hover {
+    color: #EED249;
+    background-color: transparent;
+}
+/* css/styleRep.css */
+
+
+
+/* Reset básico */
+
+* {
+
+    margin: 0;
+
+    padding: 0;
+
+    box-sizing: border-box;
+
+}
+
+
+
+body {
+
+    font-family: Arial, sans-serif;
+
+    line-height: 1;
+
+    color: #333;
+
+    background-color: #f4f4f4;
+
+    min-height: 100vh;
+
+    height: 100vh;
+
+    overflow: hidden;
+
+}
+
+
+
+/* Barra de navegación fija */
+
+.header {
+
+    position: fixed;
+
+    top: 0;
+
+    left: 0;
+
+    width: 100%;
+
+    background-color: #000;
+
+    color: #fff;
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    padding: 10px 20px;
+
+    min-height: 70px;
+
+    z-index: 1000;
+
+    box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+
+}
+
+
+
+.logo {
+
+    display: flex;
+
+    align-items: center;
+
+}
+
+
+
+.logo img {
+
+    height: 50px;
+
+    width: auto;
+
+}
+
+
+
+.nav {
+
+    display: flex;
+
+    align-items: center;
+
+}
+
+
+
+.nav-links {
+
+    display: flex;
+
+    gap: 20px;
+
+}
+
+
+
+.nav-links a {
+
+    color: #fff;
+
+    text-decoration: none;
+
+    padding: 10px;
+
+    transition: background-color 0.3s;
+
+}
+
+
+
+.nav-links a:hover {
+
+    background-color: transparent;
+
+}
+
+
+
+.menu-toggle {
+
+    display: none;
+
+    background: none;
+
+    border: none;
+
+    color: #fff;
+
+    font-size: 28px;
+
+    cursor: pointer;
+
+}
+
+
+
+/* Contenido principal */
+
+.content {
+
+    margin-top: 80px;
+
+    padding: 20px;
+
+    max-width: 1440px;
+
+    margin-left: auto;
+
+    margin-right: auto;
+
+    height: calc(100vh - 80px);
+
+    overflow: auto;
+
+}
+
+
+
+.dashboard h1 {
+
+    text-align: center;
+
+    margin-bottom: 20px;
+
+}
+
+.dashboard p {
+
+    text-align: center;
+
+    margin-bottom: 20px;
+
+}
+
+
+.section {
+
+    background-color: #fafafa;
+
+    padding: 20px;
+
+    border-radius: 16px;
+    border: 1px solid #b5b5b5;
+
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+
+    margin-bottom: 20px;
+
+}
+
+@media (min-width: 769px) {
+    #serviciosSection {
+        width: 100%;
+        max-width: 1440px;
+        margin-left: auto;
+        margin-right: auto;
+    }
+    #serviciosSection table {
+        width: 100%;
+        font-size: 0.85em;
+    }
+    #serviciosSection .filters {
+        display: flex;
+        flex-direction: row;
+        flex-wrap: nowrap;
+        gap: 14px;
+        margin-bottom: 12px;
+        align-items: flex-end;
+        justify-content: flex-start;
+        overflow-x: auto;
+    }
+    #serviciosSection .filtro-columna {
+        flex: 0 0 190px;
+        min-width: 190px;
+        max-width: 230px;
+    }
+    #serviciosSection .filtro-columna label {
+        margin-bottom: 4px;
+        font-weight: 600;
+        font-size: 0.97em;
+    }
+    #serviciosSection .filtro-columna input,
+    #serviciosSection .filtro-columna select {
+        width: 100%;
+        margin-bottom: 0;
+    }
+    #serviciosSection .buttons {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+        justify-content: flex-start;
+        margin-bottom: 10px;
+    }
+}
+
+
+
+.section h2 {
+
+    margin-bottom: 15px;
+
+}
+
+
+
+.section label {
+
+    display: block;
+
+    margin-bottom: 5px;
+
+
+    .row-sections {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 24px;
+        justify-content: center;
+    }
+
+    @media (max-width: 768px) {
+        .row-sections {
+            flex-direction: column;
+            gap: 12px;
+        }
+    }
+    font-weight: bold;
+
+}
+
+
+
+.section input, .section select {
+
+    width: 100%;
+
+    padding: 4px 7px;
+
+    margin-bottom: 8px;
+
+    border: 1px solid #ccc;
+
+    border-radius: 4px;
+
+    font-size: 14px;
+
+    min-height: 26px;
+
+}
+
+/* Formularios superiores (no Servicios Solicitados): inputs mas compactos */
+.reporte .section input,
+.reporte .section select {
+    padding: 3px 6px;
+    margin-bottom: 6px;
+    min-height: 22px;
+    font-size: 13px;
+}
+
+
+
+.buttons {
+
+    display: flex;
+
+    gap: 10px;
+
+}
+
+
+
+.buttons button {
+
+    .nav-links a {
+        width: 100%;
+        padding: 2px 5px;
+        font-size: 0.85em;
+        line-height: 0.7;
+    }
+
+    border-radius: 4px;
+
+    background-color: #2835a7;}
+
+.results {
+    margin-top: 8px;
+    font-size: 0.85rem;
+    color: #333;
+}
+
+.mini-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 4px;
+    background: #fff;
+}
+
+.mini-table th,
+.mini-table td {
+    border: 1px solid #d0d7de;
+    padding: 4px 6px;
+    text-align: left;
+    font-size: 0.78rem;
+}
+
+.mini-table th {
+    background: #f5f7fa;
+    font-weight: 600;
+}
+
+
+
+@media (max-width: 768px) {
+
+    .header {
+
+        min-height: 60px;
+
+    }
+
+
+
+    .logo img {
+
+        height: 42px;
+
+    }
+
+
+
+    .nav {
+
+        justify-content: flex-end;
+
+    }
+
+
+
+    .nav-links {
+
+        display: none;
+
+        position: absolute;
+
+        top: 60px;
+
+        right: 1rem;
+
+        background-color: #000;
+
+        flex-direction: column;
+
+        gap: 0;
+
+    }
+
+
+
+    .nav-links.active {
+
+        display: flex;
+
+    }
+
+
+
+    .nav-links a {
+
+        width: 100%;
+
+    }
+
+
+
+    .menu-toggle {
+
+        display: block;
+
+    }
+
+
+
+    .content {
+
+        padding: 10px;
+
+    }
+
+}
+
+@media (min-width: 1100px) {
+    #serviciosSection {
+        padding-top: 4px !important;
+        padding-bottom: 4px !important;
+        margin-bottom: 8px !important;
+        min-height: unset !important;
+        max-height: unset !important;
+        overflow: visible !important;
+    }
+        padding: 8px 10px 6px;
+        max-width: 1500px;
+        height: calc(100vh - 74px);
+        overflow: hidden;
+    }
+
+    .dashboard {
+        height: 100%;
+        display: flex;
+        flex-direction: column;
+        gap: 8px;
+        overflow: hidden;
+    }
+
+    .dashboard h1 {
+        margin-bottom: 2px;
+        font-size: 1.28rem;
+    }
+
+    .dashboard p {
+        margin-bottom: 4px;
+        font-size: 0.86rem;
+    }
+
+    .reporte {
+        display: grid;
+        grid-template-columns: repeat(4, minmax(200px, 1fr));
+        gap: 8px;
+        margin-bottom: 4px;
+        align-items: start;
+        flex: 0 0 auto;
+    }
+
+    .reporte .section,
+    #ventasSection,
+    #capacitacionesSection,
+    #clienteSection,
+    #exportSection {
+        width: 100%;
+        min-width: 0;
+        max-width: none;
+        flex: none;
+        margin: 0;
+        padding: 8px 10px;
+    }
+
+    .section {
+        padding: 9px 10px;
+        border-radius: 10px;
+        margin-bottom: 8px;
+    }
+
+    .section h2 {
+        margin-bottom: 6px;
+        font-size: 0.92rem;
+    }
+
+    .section label {
+        margin-bottom: 2px;
+        font-size: 0.78rem;
+    }
+
+    .section input,
+    .section select {
+        padding: 3px 6px;
+        margin-bottom: 6px;
+        font-size: 0.82rem;
+        min-height: 24px;
+    }
+
+    .reporte .section input,
+    .reporte .section select {
+        padding: 2px 6px;
+        margin-bottom: 5px;
+        min-height: 20px;
+        font-size: 0.78rem;
+    }
+
+    .buttons {
+        gap: 6px;
+        margin-top: 0;
+    }
+
+    form button,
+    form input[type="button"],
+    form input[type="submit"],
+    form input[type="reset"],
+    body button {
+        width: auto;
+        min-width: 0;
+        max-width: none;
+        padding: 3px 8px;
+        font-size: 12px;
+        line-height: 1.1;
+    }
+
+    #clienteResults {
+        margin-top: 4px;
+        font-size: 0.78rem;
+    }
+
+    #serviciosSection {
+        margin-top: 0;
+        flex: 1 1 auto;
+        min-height: 0;
+        display: flex;
+        flex-direction: column;
+        overflow: hidden;
+    }
+
+    #serviciosSection h2 {
+        margin-bottom: 6px;
+    }
+
+    #serviciosSection .filters {
+        padding: 18px 12px 12px 12px;
+        margin-bottom: 18px;
+        gap: 14px;
+        flex: 0 0 auto;
+    }
+
+    .filtro-columna label {
+        font-size: 1em;
+        margin-bottom: 5px;
+    }
+
+    .filtro-columna input,
+    .filtro-columna select {
+        height: 28px;
+        font-size: 0.93em;
+        padding: 3px 7px;
+    }
+
+    .filtro-botones {
+        gap: 16px;
+        margin-top: 10px;
+    }
+
+    #serviciosTable {
+        font-size: 0.85rem;
+    }
+
+    #serviciosTable th,
+    #serviciosTable td {
+        padding: 8px 6px;
+    }
+}
+
+@media (min-width: 901px) and (max-width: 1280px) {
+    .reporte {
+        grid-template-columns: repeat(2, minmax(220px, 1fr));
+    }
+}
+
+/* Compacta solo la altura de Servicios Solicitados */
+#serviciosSection {
+    padding: 10px 12px;
+    margin-bottom: 8px;
+}
+
+#serviciosSection h2 {
+    margin-bottom: 6px;
+}
+
+#serviciosSection .filters {
+    padding: 8px 8px 6px 8px;
+    margin-bottom: 8px;
+    gap: 8px;
+}
+
+#serviciosSection .filtro-columna label {
+    margin-bottom: 3px;
+    font-size: 0.94em;
+}
+
+#serviciosSection .filtro-columna input,
+#serviciosSection .filtro-columna select {
+    height: 24px;
+    padding: 2px 6px;
+    font-size: 0.88em;
+}
+
+#serviciosSection .filtro-botones {
+    margin-top: 4px;
+    margin-bottom: 6px;
+    gap: 6px;
+}
+
+#serviciosSection .filtro-botones button {
+    padding: 3px 8px;
+    font-size: 12px;
+}
+
+#serviciosSection #serviciosTable th,
+#serviciosSection #serviciosTable td {
+    padding: 5px 4px;
+}
+
+body.modal-open {
+    overflow: hidden;
+}
+
+.detalle-modal {
+    position: fixed;
+    inset: 0;
+    background: #f4f4f4;
+    display: none;
+    align-items: stretch;
+    justify-content: stretch;
+    z-index: 1200;
+    padding: 0;
+}
+
+.detalle-modal.is-open {
+    display: flex;
+}
+
+.detalle-modal-content {
+    width: 100%;
+    max-width: none;
+    height: 100vh;
+    max-height: 100vh;
+    overflow: auto;
+    background: #ffffff;
+    border-radius: 0;
+    box-shadow: none;
+    border: none;
+}
+
+.detalle-modal-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    padding: 16px 20px;
+    border-bottom: 1px solid #e5e7eb;
+    background: #ffffff;
+    position: sticky;
+    top: 0;
+    z-index: 2;
+}
+
+.detalle-modal-header h3 {
+    margin: 0;
+    font-size: 1rem;
+    color: #1a237e;
+}
+
+.detalle-head-text {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+}
+
+#servicioDetalleSubtitulo {
+    margin: 0;
+    font-size: 0.86rem;
+    color: #455a64;
+}
+
+.estado-separador {
+    margin: 0 6px;
+    color: #90a4ae;
+}
+
+.estado-badge {
+    display: inline-block;
+    padding: 2px 8px;
+    border-radius: 999px;
+    font-size: 0.78rem;
+    font-weight: 700;
+    letter-spacing: 0.01em;
+    border: 1px solid transparent;
+}
+
+.estado-pendiente {
+    background: #fff7ed;
+    color: #9a3412;
+    border-color: #fdba74;
+}
+
+.estado-proceso {
+    background: #eff6ff;
+    color: #1e40af;
+    border-color: #93c5fd;
+}
+
+.estado-completado {
+    background: #ecfdf5;
+    color: #166534;
+    border-color: #86efac;
+}
+
+.estado-cancelado {
+    background: #fef2f2;
+    color: #991b1b;
+    border-color: #fca5a5;
+}
+
+.estado-default {
+    background: #f1f5f9;
+    color: #334155;
+    border-color: #cbd5e1;
+}
+
+.detalle-close {
+    min-width: 88px;
+}
+
+.detalle-modal-body {
+    padding: 18px 20px;
+}
+
+.detalle-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(260px, 1fr));
+    gap: 12px 18px;
+    font-size: 0.98rem;
+    color: #263238;
+}
+
+.detalle-observaciones {
+    grid-column: 1 / -1;
+    background: #f9fafb;
+    border: 1px solid #e5e7eb;
+    border-radius: 8px;
+    padding: 10px;
+    line-height: 1.45;
+    white-space: pre-wrap;
+}
+
+@media (max-width: 768px) {
+    .detalle-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .detalle-modal-content {
+        height: 100vh;
+        max-height: 100vh;
+    }
+
+    .detalle-modal-header,
+    .detalle-modal-body {
+        padding-left: 12px;
+        padding-right: 12px;
+    }
+}

@@ -1,0 +1,783 @@
+@import url("https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap");
+
+
+
+/* style.css - Estilos principales para WARNMEX */
+
+:root {
+
+  --color-principal: #e53935;
+
+  --color-secundario: #212121;
+
+  --color-fondo: #f5f5f5;
+
+  --color-blanco: #fff;
+
+  --color-texto: #212121;
+
+}
+
+
+
+* {
+
+  box-sizing: border-box;
+
+}
+
+body {
+
+  margin: 0;
+
+  font-family: 'Montserrat', Arial, sans-serif;
+
+  background: var(--color-fondo);
+
+  color: var(--color-texto);
+
+}
+
+.btn[style*="background:#43a047"]:hover {
+
+	background: #E78C36!important;
+
+}
+
+body {
+
+	font-family: 'Montserrat', Arial, sans-serif;
+
+	background:F5F5F5;
+
+	margin: 0;
+
+	color: #212121;
+
+}
+
+.header {
+
+  position: fixed;
+
+  top: 0;
+
+  left: 0;
+
+  width: 100%;
+
+  background: #111;
+
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+
+  z-index: 1000;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: space-between;
+
+  padding: 0.5rem 2rem;
+
+}
+
+.logo {
+
+  height: 80px;
+
+}
+
+.nav {
+
+  display: flex;
+
+  align-items: center;
+
+}
+.nav-links {
+
+  display: flex;
+
+  gap: 1.5rem;
+
+}
+.nav-links a {
+
+  text-decoration: none;
+
+  font-family: 'Montserrat', Arial, sans-serif;
+
+  color: #FFFFFF;
+
+  font-weight: 200;
+
+  font-size: 1rem;
+
+  padding: 0.5rem 1.2rem;
+
+  margin: 20 8px;
+
+  transition: background 0.2s, color 0.2s;
+
+}
+
+.nav-links a:hover {
+
+  color: #FFD700;
+
+}
+
+.hamburger {
+
+    display: none;
+
+    flex-direction: column;
+
+    cursor: pointer;
+
+    margin-left: 1rem;
+
+}
+
+.hamburger span {
+
+    width: 25px;
+
+    height: 3px;
+
+    background: #FFD700;
+
+    margin: 3px 0;
+
+    color:#111;
+
+    transition: var(--transition);
+
+}
+
+
+.menu-toggle {
+
+  display: none;
+
+  background: transparent;
+
+  border: none;
+
+  font-size: 1.5rem;
+
+  color: white;
+
+  cursor: pointer;
+
+  padding: 0.3rem 0.6rem;
+
+  z-index: 1300;
+
+  margin-left: auto;
+
+}
+
+
+/*
+@media (min-width: 901px) {
+
+  .menu-toggle {
+
+    display: block;
+
+  }  
+
+}*/
+
+
+
+@media (max-width: 900px) {
+
+  .header {
+
+    padding: 0.5rem 1rem;
+
+  }
+
+  .nav-links {
+
+    flex-direction: column;
+
+    position: absolute;
+
+    top: 100%;
+
+    right: 0;
+
+    background: #000;
+
+    width: auto;
+
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
+
+    display: none !important;
+
+    padding: 0;
+
+    margin: 0;
+
+    gap: 0;
+
+    z-index: 1200;
+
+  }
+
+
+
+  .nav-links a {
+
+    padding: 0.5rem 1rem;
+
+    border-bottom: none;
+
+    font-size: 0.9rem;
+
+    width: auto;
+
+    display: block;
+
+    color: #fff;
+
+    text-decoration: none;
+
+    transition: background 0.2s;
+
+    white-space: nowrap;
+
+  }
+
+
+
+  .nav-links a:hover {
+
+    color: #FFD700;
+
+  }
+
+
+
+  .nav-links.active {
+
+    display: flex !important;
+
+  }
+
+
+
+  .menu-toggle {
+
+    display: block;
+
+  }
+
+}
+
+
+
+  .main {
+
+    max-width: 95%;
+
+    margin: 38px auto 20px auto;
+
+    padding: 1rem 1.2rem;
+
+  }
+
+
+
+  .form-group img {
+
+    width: 22px;
+
+    height: 22px;
+
+  }
+
+
+
+  .btn {
+
+    padding: 0.6rem 1.2rem;
+
+    font-size: 0.95rem;
+
+  }
+
+
+
+
+
+@media (max-width: 480px) {
+
+  .header {
+
+    padding: 0 0.5rem;
+
+    height: 60px;
+
+  }
+
+
+
+  .logo {
+
+    height: 50px;
+
+  }
+
+
+
+  .menu-toggle {
+
+    font-size: 1.5rem;
+
+    padding: 0.3rem;
+
+  }
+
+
+
+  .main {
+
+    max-width: 98%;
+
+    margin: 36px auto 15px auto;
+
+    padding: 0.8rem 0.9rem;
+
+    border-radius: 10px;
+
+  }
+
+
+
+  .titulo {
+
+    font-size: 1.2rem;
+
+    margin-bottom: 0.7rem;
+
+  }
+
+
+
+  .form-group {
+
+    margin-bottom: 0.6rem;
+
+  }
+
+
+
+  .form-group img {
+
+    width: 20px;
+
+    height: 20px;
+
+    margin-right: 0.5rem;
+
+  }
+
+
+
+  .form-group input {
+
+    padding: 0.5rem 0.7rem;
+
+    font-size: 0.85rem;
+
+    border-radius: 6px;
+
+  }
+
+
+
+  .btn {
+
+    padding: 0.5rem 1rem;
+
+    font-size: 0.85rem;
+
+    margin-top: 0.5rem;
+
+    width: 100%;
+
+  }
+
+
+
+  .enlace {
+
+    font-size: 0.85rem;
+
+  }
+
+}
+
+
+
+.main {
+
+  margin-top: 44px;
+
+}
+
+
+
+.main {
+
+  max-width: 460px;
+
+  margin: 36px auto 20px auto;
+
+	background: #fafafa;
+
+	border-radius: 16px;
+
+	box-shadow: 0 2px 12px rgba(0,0,0,0.08);
+
+	padding: 1rem 2.5rem;
+
+	border: 2px solid #111;
+
+	width: 95%;
+
+}
+
+.titulo {
+
+	text-align: center;
+
+	color: #212121;
+
+  font-size: 2rem;
+
+	margin-bottom: 0.8rem;
+
+	font-weight: bold;
+
+}
+
+.form-group {
+
+	display: flex;
+
+	align-items: center;
+
+  margin-bottom: 0.8rem;
+
+}
+
+.form-group img {
+
+	width: 24px;
+
+	height: 24px;
+
+	margin-right: 0.6rem;
+
+}
+
+.form-group input {
+
+	flex: 1;
+
+	padding: 0.7rem 1rem;
+
+	border: 1px solid #ccc;
+
+	border-radius: 8px;
+
+	font-size: 1rem;
+
+}
+
+.btn {
+
+	background: #ce2320;
+
+	color: #fff;
+
+	border: none;
+
+	border-radius: 8px;
+
+	padding: 0.8rem 2rem;
+
+	font-size: 1rem;
+
+	font-weight: bold;
+
+	cursor: pointer;
+
+	margin-top: 0.6rem;
+
+	transition: background 0.2s;
+
+}
+
+.btn:hover {
+
+	background: #8b1e1e;
+
+}
+
+.enlace {
+
+	color: #e53935;
+
+	text-decoration: underline;
+
+	cursor: pointer;
+
+	font-size: 0.95rem;
+
+	margin-left: 0.5rem;
+
+}
+
+/* Optimizacion para escritorio con formulario en columna */
+@media (min-width: 1024px) and (max-height: 1024px) {
+  body {
+    min-height: 100vh;
+    padding-top: 85px;
+  }
+
+  .header {
+    padding: 0.3rem 2rem;
+  }
+  
+  .logo {
+    height: 60px;
+  }
+  
+  .main {
+    margin: 40px auto 15px auto;
+    padding: 0.8rem 1.5rem;
+    max-width: 460px;
+  }
+  
+  .titulo {
+    font-size: 2rem;
+    margin-bottom: 0.6rem;
+  }
+  
+  /* Formulario principal en una sola columna */
+  #registroForm {
+    display: flex;
+    flex-direction: column;
+    gap: 0.6rem;
+    width: 100%;
+    max-width: 390px;
+    margin: 0 auto;
+  }
+  
+  #registroForm .form-group {
+    margin-bottom: 0;
+  }
+  
+  #registroForm .form-group img {
+    width: 20px;
+    height: 20px;
+    margin-right: 0.5rem;
+  }
+  
+  #registroForm .form-group input {
+    padding: 0.5rem 0.7rem;
+    font-size: 0.9rem;
+  }
+  
+  /* Mensaje y boton alineados en columna */
+  #mensaje {
+    padding: 0.4rem !important;
+    margin: 0 !important;
+    font-size: 0.85rem !important;
+  }
+  
+  #registroForm .btn {
+    padding: 0.5rem 1.2rem;
+    font-size: 1rem;
+    margin-top: 0.3rem;
+    width: 100%;
+    max-width: none;
+    margin-left: 0;
+    margin-right: 0;
+  }
+  
+  #registroForm input[type="hidden"] {
+    display: none;
+  }
+  
+  /* Enlaces de navegación compactos */
+  .main > div[style*="text-align:center"] {
+    margin-top: 0.4rem !important;
+    font-size: 0.85rem !important;
+  }
+  
+  .enlace {
+    font-size: 0.85rem;
+  }
+  
+  /* Secciones adicionales tambien en columna */
+  .validacion, .reenviar, .activar {
+    margin-top: 0.6rem !important;
+    padding: 0.6rem;
+    background: #f9f9f9;
+    border-radius: 8px;
+    border: 2px solid #e0e0e0;
+  }
+  
+  .validacion .titulo,
+  .reenviar .titulo,
+  .activar .titulo {
+    font-size: 1rem !important;
+    margin-bottom: 0.5rem;
+  }
+  
+  .validacion form,
+  .reenviar form,
+  .activar form {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0.5rem;
+  }
+  
+  .validacion .form-group,
+  .reenviar .form-group,
+  .activar .form-group {
+    width: 100%;
+    min-width: 0;
+    margin-bottom: 0;
+  }
+  
+  .validacion input[type="text"],
+  .validacion input[type="email"],
+  .reenviar input,
+  .activar input {
+    margin-bottom: 0 !important;
+    padding: 0.5rem 0.7rem !important;
+    font-size: 0.85rem !important;
+  }
+  
+  .validacion .btn,
+  .reenviar .btn,
+  .activar .btn {
+    padding: 0.5rem 1rem !important;
+    font-size: 0.85rem !important;
+    margin-top: 0 !important;
+    width: 100%;
+  }
+}
+
+@media (min-width: 901px) and (min-height: 1025px) {
+  body {
+    min-height: 100vh;
+    padding-top: 85px;
+  }
+
+  .main {
+    margin: 40px auto 20px auto;
+  }
+
+  #registroForm {
+    width: 100%;
+    max-width: 390px;
+    margin: 0 auto;
+  }
+}
+
+/* ---- Requisitos de contraseña ---- */
+.contrasena-wrapper {
+  position: relative;
+}
+
+.requisitos-contrasena {
+  position: absolute;
+  left: calc(100% + 14px);
+  top: 0;
+  z-index: 200;
+  background: #fff;
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+  padding: 0.6rem 1rem 0.5rem 1rem;
+  font-size: 0.82rem;
+  width: 290px;
+  box-shadow: 0 4px 16px rgba(0,0,0,0.13);
+  white-space: normal;
+}
+
+/* Flecha hacia la izquierda */
+.requisitos-contrasena::before {
+  content: '';
+  position: absolute;
+  left: -8px;
+  top: 14px;
+  border-width: 7px 8px 7px 0;
+  border-style: solid;
+  border-color: transparent #e0e0e0 transparent transparent;
+}
+
+.requisitos-contrasena::after {
+  content: '';
+  position: absolute;
+  left: -6px;
+  top: 15px;
+  border-width: 6px 7px 6px 0;
+  border-style: solid;
+  border-color: transparent #fff transparent transparent;
+}
+
+.requisitos-contrasena .req-titulo {
+  margin: 0 0 0.3rem 0;
+  font-weight: 600;
+  color: #212121;
+  font-size: 0.83rem;
+}
+
+.requisitos-contrasena ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.req-item {
+  padding: 0.15rem 0;
+  transition: color 0.2s;
+}
+
+.req-invalido {
+  color: #c62828;
+}
+
+.req-valido {
+  color: #2e7d32;
+}
+
+/* En móvil y tablet el panel de requisitos aparece debajo del campo */
+@media (max-width: 1023px) {
+  .requisitos-contrasena {
+    position: static;
+    left: auto;
+    top: auto;
+    width: 100%;
+    box-sizing: border-box;
+    margin: -0.3rem 0 0.7rem 0;
+    box-shadow: none;
+    white-space: normal;
+  }
+
+  .requisitos-contrasena::before,
+  .requisitos-contrasena::after {
+    display: none;
+  }
+}
